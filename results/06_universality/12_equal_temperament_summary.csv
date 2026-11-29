@@ -1,0 +1,2 @@
+hypothesis_id,raw_n_sig,n_online,raw_rate,binom_p,binom_ci_lower,binom_ci_upper,fdr_n_sig,fdr_rate,tsimane_effect,tsimane_p_value,tsimane_p_value_two
+12_equal_temperament,56,61,0.9180327868852459,6.418014175758922e-67,0.8353521442039988,1,56,0.9180327868852459,0.06094433717761657,0.029097090290970903,0.058194180581941805

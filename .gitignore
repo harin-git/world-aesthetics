@@ -1,0 +1,10 @@
+# Data from the Zenodo archive and generated outputs
+/data
+/processed
+/figures
+Rplots.pdf
+.Rhistory
+.RData
+**/.DS_Store
+__pycache__/
+/source_data

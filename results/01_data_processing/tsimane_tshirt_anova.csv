@@ -1,0 +1,2 @@
+n_participants,df1,df2,F,p,ges,mauchly_p,gg_epsilon,gg_df1,gg_df2,gg_p
+57,4,224,8.808,1.27e-6,0.118,0.364,0.916,3.66,205.08,3.14e-6

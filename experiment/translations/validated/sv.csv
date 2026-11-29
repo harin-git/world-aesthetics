@@ -1,0 +1,42 @@
+key,en,translation
+colour_combination,colour_combination,färgkombination
+shape,shape,form
+chord,chord,ackord
+melody,melody,melodi
+curvature,curvature,kurvatur
+custom_yes,Yes,Ja
+custom_no,No,Nej
+main_question,How much do you like this {EXPERIMENT_TYPE_TEXT} from a scale of <strong>1 (not at all) to {POINT_SCALE} (very much)?</strong>,"Hur mycket gillar du denna {EXPERIMENT_TYPE_TEXT} på en skala från <strong>1 (inte alls) till {POINT_SCALE} (väldigt mycket)?</strong>"
+colour_info1,This experiment requires seeing different colours on the monitor.,"Detta experiment kräver att du kan se olika färger på skärmen."
+colour_info2,First we will test if you can see the displayed colours and numbers correctly.,"Först ska vi testa om du kan se de visade färgerna och siffrorna korrekt."
+colour_blind_question,Have you been diagnosed with colour blindness?,Har du blivit diagnostiserad med färgblindhet?
+night_light_warning1,<strong>Warning:</strong> Please turn off any night light / blue light filter mode on your device.,"<strong>Varning:</strong> Stäng av alla nattljus/blåljusfilter på din enhet."
+night_light_warning2,These modes affect colour display and will impact the experiment.,"Dessa lägen påverkar färgvisningen och kommer att påverka experimentet."
+brightness_check_info1,This experiment requires accurate colour display.,Detta experiment kräver korrekt färgvisning.
+brightness_check_info2,<strong>Please adjust your screen brightness</strong> until you can clearly see all squares below.,"<strong>Justera din skärmljusstyrka</strong> tills du tydligt kan se alla rutor nedan."
+brightness_check_info3,How many grey squares can you see?,Hur många grå rutor kan du se?
+headphone_info1,This experiment requires wearing headphones.,Detta experiment kräver att du använder hörlurar.
+headphone_info2,Please wear headphones for the duration of the experiment.,"Använd hörlurar under hela experimentet."
+headphone_info3,I'm wearing headphones,Jag använder hörlurar
+start_warning_info1,There is no right answer but our experiment tracks your performance.,"Det finns inget rätt svar, men vårt experiment spårar din prestation."
+start_warning_info2,We check your consistency. Experiment will terminate early if we detect dishonest behavior.,"Vi kontrollerar din konsekvens. Experimentet avslutas i förtid om vi upptäcker oärligt beteende."
+start_warning_info3,Best way to complete the experiment is to provide sincere answers.,"Bästa sättet att slutföra experimentet är att ge ärliga svar."
+start_warning_info4,I got it!,Jag förstår!
+for_science_info1,Would you say you answered questions in this study sincerely without randomly clicking?,"Skulle du säga att du svarade ärligt på frågorna i denna studie utan att klicka slumpmässigt?"
+for_science_info2,Your answer will not affect your payment nor your future participations (it's for the sake of science!),"Ditt svar kommer inte att påverka din betalning eller dina framtida deltaganden (det är för vetenskapens skull!)"
+listen_sounds,listen to sounds,lyssna på ljud
+must_use_headphones,Must use Headphones,Måste använda hörlurar
+see_images,see images,se bilder
+study_title,"{STIMULI_TYPE} and tell us how much you like them ({HEADPHONE}Chrome browser only, {ESTIMATE_TIME} minutes, £{PAYMENT})","{STIMULI_TYPE} och berätta hur mycket du gillar dem ({HEADPHONE}endast Chrome-webbläsare, {ESTIMATE_TIME} minuter, £{PAYMENT})"
+study_description1,You will {STIMULI_TYPE} and judge how much you like them ({HEADPHONE}Chrome browser required).,"Du kommer att {STIMULI_TYPE} och bedöma hur mycket du gillar dem ({HEADPHONE}Chrome-webbläsare krävs)."
+study_description2,We recommend opening the experiment in an incognito window in Chrome because some browser add-ons can break the experiment.,"Vi rekommenderar att du öppnar experimentet i ett inkognitofönster i Chrome eftersom vissa webbläsartillägg kan störa experimentet."
+study_description3,"If you have any questions or concerns, please contact us through Prolific.","Om du har några frågor eller funderingar, kontakta oss genom Prolific."
+exp_start_info1,"Get ready, you will now start the experiment!","Gör dig redo, nu börjar experimentet!"
+exp_start_info2,You will {STIMULI_TYPE} and be asked to rate <b>how much you like them</b>.,"Du kommer att {STIMULI_TYPE} och bli ombedd att betygsätta <b>hur mycket du gillar dem</b>."
+exp_start_info3,Let's go!,Låt oss börja!
+exp_end_info1,Congrats! You have completed the experiment.,"Grattis! Du har slutfört experimentet."
+exp_end_info2,"Before you go, we would like to ask you some questions about your basic demographics.","Innan du går, skulle vi vilja ställa några frågor om din grundläggande demografi."
+antiphase_question,"Which sound is the quietest? 1, 2, or 3?","Vilket ljud är tystast? 1, 2, eller 3?"
+volume_calibration1,Please listen to the following sound and adjust your computer's output volume until it is at a comfortable level.,"Lyssna på följande ljud och justera datorns utgångsvolym tills den är på en bekväm nivå."
+volume_calibration2,"If you can't hear anything, there may be a problem with your playback configuration or your internet connection. You can refresh the page to try loading the audio again.","Om du inte kan höra något kan det vara problem med din uppspelningskonfiguration eller internetanslutning. Du kan uppdatera sidan för att försöka ladda ljudet igen."
+beep_headphone_test,"Which sound is different from the other two: 1, 2, or 3?","Vilket ljud är annorlunda än de andra två: 1, 2, eller 3?"

@@ -1,0 +1,42 @@
+key,en,translation
+colour_combination,colour_combination,色の組み合わせ
+shape,shape,形
+chord,chord,和音
+melody,melody,メロディー
+curvature,curvature,曲線
+custom_yes,Yes,はい
+custom_no,No,いいえ
+main_question,How much do you like this {EXPERIMENT_TYPE_TEXT} from a scale of <strong>1 (not at all) to {POINT_SCALE} (very much)?</strong>,"この{EXPERIMENT_TYPE_TEXT}について、<strong>1（全く好きではない）から{POINT_SCALE}（とても好き）</strong>の範囲で評価してください。"
+colour_info1,This experiment requires seeing different colours on the monitor.,"このテストでは、モニター上で異なる色を見分ける必要があります。"
+colour_info2,First we will test if you can see the displayed colours and numbers correctly.,"まず、表示される色と数字が正しく見えるかテストします。"
+colour_blind_question,Have you been diagnosed with colour blindness?,"色覚異常と診断されたことはありますか？"
+night_light_warning1,<strong>Warning:</strong> Please turn off any night light / blue light filter mode on your device.,"<strong>警告：</strong>デバイスのナイトライト/ブルーライトフィルターモードをオフにしてください。"
+night_light_warning2,These modes affect colour display and will impact the experiment.,"これらのモードは色の表示に影響を与え、実験結果に影響を及ぼします。"
+brightness_check_info1,This experiment requires accurate colour display.,"この実験では、正確な色の表示が必要です。"
+brightness_check_info2,<strong>Please adjust your screen brightness</strong> until you can clearly see all squares below.,"下記のすべての四角形がはっきりと見えるまで、<strong>画面の明るさを調整</strong>してください。"
+brightness_check_info3,How many grey squares can you see?,"灰色の四角形は何個見えますか？"
+headphone_info1,This experiment requires wearing headphones.,"この実験ではヘッドホンの使用が必要です。"
+headphone_info2,Please wear headphones for the duration of the experiment.,"実験中はヘッドホンを着用してください。"
+headphone_info3,I'm wearing headphones,"ヘッドホンを着用しています"
+start_warning_info1,There is no right answer but our experiment tracks your performance.,"正解はありませんが、あなたの回答は記録されます。"
+start_warning_info2,We check your consistency. Experiment will terminate early if we detect dishonest behavior.,"回答の一貫性をチェックしています。不誠実な行動が検出された場合、実験は途中で終了します。"
+start_warning_info3,Best way to complete the experiment is to provide sincere answers.,"実験を完了する最良の方法は、誠実に回答することです。"
+start_warning_info4,I got it!,"理解しました！"
+for_science_info1,Would you say you answered questions in this study sincerely without randomly clicking?,"この実験で、ランダムにクリックせず、誠実に回答しましたか？"
+for_science_info2,Your answer will not affect your payment nor your future participations (it's for the sake of science!),"あなたの回答は報酬や今後の参加に影響しません（これは科学のためです！）"
+listen_sounds,listen to sounds,"音を聴く"
+must_use_headphones,Must use Headphones,"ヘッドホン必須"
+see_images,see images,"画像を見る"
+study_title,"{STIMULI_TYPE} and tell us how much you like them ({HEADPHONE}Chrome browser only, {ESTIMATE_TIME} minutes, £{PAYMENT})","{STIMULI_TYPE}を評価してください（{HEADPHONE}Chromeブラウザのみ、{ESTIMATE_TIME}分、£{PAYMENT}）"
+study_description1,You will {STIMULI_TYPE} and judge how much you like them ({HEADPHONE}Chrome browser required).,"あなたは{STIMULI_TYPE}を行い、それらをどの程度好きかを評価します（{HEADPHONE}Chromeブラウザが必要です）。"
+study_description2,We recommend opening the experiment in an incognito window in Chrome because some browser add-ons can break the experiment.,"ブラウザの拡張機能が実験に影響を与える可能性があるため、Chromeのシークレットウィンドウでの実験を推奨します。"
+study_description3,"If you have any questions or concerns, please contact us through Prolific.","ご質問やご不明な点がございましたら、Prolificを通じてお問い合わせください。"
+exp_start_info1,"Get ready, you will now start the experiment!","準備はよろしいですか？実験を開始します！"
+exp_start_info2,You will {STIMULI_TYPE} and be asked to rate <b>how much you like them</b>.,"あなたは{STIMULI_TYPE}を行い、<b>それらをどの程度好きか</b>評価するよう求められます。"
+exp_start_info3,Let's go!,"始めましょう！"
+exp_end_info1,Congrats! You have completed the experiment.,"おめでとうございます！実験が完了しました。"
+exp_end_info2,"Before you go, we would like to ask you some questions about your basic demographics.","最後に、基本的な個人情報についていくつか質問させていただきます。"
+antiphase_question,"Which sound is the quietest? 1, 2, or 3?","どの音が最も小さいですか？1、2、3のうちどれですか？"
+volume_calibration1,Please listen to the following sound and adjust your computer's output volume until it is at a comfortable level.,"以下の音を聴いて、快適なレベルになるようにコンピュータの音量を調整してください。"
+volume_calibration2,"If you can't hear anything, there may be a problem with your playback configuration or your internet connection. You can refresh the page to try loading the audio again.","音が聞こえない場合は、再生設定またはインターネット接続に問題がある可能性があります。ページを更新して、もう一度音声を読み込んでみてください。"
+beep_headphone_test,"Which sound is different from the other two: 1, 2, or 3?","3つの音のうち、他の2つと異なる音はどれですか？1、2、3のうちどれですか？"

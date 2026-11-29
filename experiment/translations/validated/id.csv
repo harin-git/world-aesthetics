@@ -1,0 +1,42 @@
+key,en,translation
+colour_combination,colour_combination,kombinasi warna
+shape,shape,bentuk
+chord,chord,akor
+melody,melody,melodi
+curvature,curvature,kelengkungan
+custom_yes,Yes,Ya
+custom_no,No,Tidak
+main_question,How much do you like this {EXPERIMENT_TYPE_TEXT} from a scale of <strong>1 (not at all) to {POINT_SCALE} (very much)?</strong>,"Seberapa suka Anda dengan {EXPERIMENT_TYPE_TEXT} ini dalam skala <strong>1 (sama sekali tidak) hingga {POINT_SCALE} (sangat suka)?</strong>"
+colour_info1,This experiment requires seeing different colours on the monitor.,"Eksperimen ini memerlukan kemampuan untuk melihat warna yang berbeda di layar monitor."
+colour_info2,First we will test if you can see the displayed colours and numbers correctly.,"Pertama, kami akan menguji apakah Anda dapat melihat warna dan angka yang ditampilkan dengan benar."
+colour_blind_question,Have you been diagnosed with colour blindness?,"Apakah Anda pernah didiagnosis buta warna?"
+night_light_warning1,<strong>Warning:</strong> Please turn off any night light / blue light filter mode on your device.,"<strong>Peringatan:</strong> Mohon matikan mode night light / filter cahaya biru pada perangkat Anda."
+night_light_warning2,These modes affect colour display and will impact the experiment.,"Mode-mode ini mempengaruhi tampilan warna dan akan berdampak pada eksperimen."
+brightness_check_info1,This experiment requires accurate colour display.,"Eksperimen ini memerlukan tampilan warna yang akurat."
+brightness_check_info2,<strong>Please adjust your screen brightness</strong> until you can clearly see all squares below.,"<strong>Mohon sesuaikan kecerahan layar Anda</strong> hingga Anda dapat melihat semua kotak di bawah dengan jelas."
+brightness_check_info3,How many grey squares can you see?,"Berapa banyak kotak abu-abu yang dapat Anda lihat?"
+headphone_info1,This experiment requires wearing headphones.,"Eksperimen ini memerlukan penggunaan headphone."
+headphone_info2,Please wear headphones for the duration of the experiment.,"Mohon gunakan headphone selama eksperimen berlangsung."
+headphone_info3,I'm wearing headphones,"Saya menggunakan headphone"
+start_warning_info1,There is no right answer but our experiment tracks your performance.,"Tidak ada jawaban yang benar atau salah, tetapi eksperimen kami melacak kinerja Anda."
+start_warning_info2,We check your consistency. Experiment will terminate early if we detect dishonest behavior.,"Kami memeriksa konsistensi Anda. Eksperimen akan dihentikan lebih awal jika kami mendeteksi perilaku tidak jujur."
+start_warning_info3,Best way to complete the experiment is to provide sincere answers.,"Cara terbaik untuk menyelesaikan eksperimen adalah dengan memberikan jawaban yang jujur."
+start_warning_info4,I got it!,"Saya mengerti!"
+for_science_info1,Would you say you answered questions in this study sincerely without randomly clicking?,"Apakah Anda menjawab pertanyaan dalam studi ini dengan jujur tanpa mengklik secara acak?"
+for_science_info2,Your answer will not affect your payment nor your future participations (it's for the sake of science!),"Jawaban Anda tidak akan mempengaruhi pembayaran atau partisipasi Anda di masa depan (ini demi kepentingan ilmu pengetahuan!)"
+listen_sounds,listen to sounds,"mendengarkan suara"
+must_use_headphones,Must use Headphones,"Wajib menggunakan Headphone"
+see_images,see images,"melihat gambar"
+study_title,"{STIMULI_TYPE} and tell us how much you like them ({HEADPHONE}Chrome browser only, {ESTIMATE_TIME} minutes, £{PAYMENT})","{STIMULI_TYPE} dan beri tahu kami seberapa suka Anda ({HEADPHONE}hanya browser Chrome, {ESTIMATE_TIME} menit, £{PAYMENT})"
+study_description1,You will {STIMULI_TYPE} and judge how much you like them ({HEADPHONE}Chrome browser required).,"Anda akan {STIMULI_TYPE} dan menilai seberapa suka Anda ({HEADPHONE}diperlukan browser Chrome)."
+study_description2,We recommend opening the experiment in an incognito window in Chrome because some browser add-ons can break the experiment.,"Kami menyarankan untuk membuka eksperimen dalam jendela penyamaran di Chrome karena beberapa add-on browser dapat mengganggu eksperimen."
+study_description3,"If you have any questions or concerns, please contact us through Prolific.","Jika Anda memiliki pertanyaan atau masalah, silakan hubungi kami melalui Prolific."
+exp_start_info1,"Get ready, you will now start the experiment!","Bersiaplah, Anda akan memulai eksperimen!"
+exp_start_info2,You will {STIMULI_TYPE} and be asked to rate <b>how much you like them</b>.,"Anda akan {STIMULI_TYPE} dan diminta untuk menilai <b>seberapa suka Anda</b>."
+exp_start_info3,Let's go!,"Mari kita mulai!"
+exp_end_info1,Congrats! You have completed the experiment.,"Selamat! Anda telah menyelesaikan eksperimen."
+exp_end_info2,"Before you go, we would like to ask you some questions about your basic demographics.","Sebelum selesai, kami ingin mengajukan beberapa pertanyaan tentang data demografis dasar Anda."
+antiphase_question,"Which sound is the quietest? 1, 2, or 3?","Suara mana yang paling pelan? 1, 2, atau 3?"
+volume_calibration1,Please listen to the following sound and adjust your computer's output volume until it is at a comfortable level.,"Silakan dengarkan suara berikut dan sesuaikan volume output komputer Anda hingga mencapai tingkat yang nyaman."
+volume_calibration2,"If you can't hear anything, there may be a problem with your playback configuration or your internet connection. You can refresh the page to try loading the audio again.","Jika Anda tidak dapat mendengar apa pun, mungkin ada masalah dengan konfigurasi pemutaran atau koneksi internet Anda. Anda dapat memuat ulang halaman untuk mencoba memuat audio kembali."
+beep_headphone_test,"Which sound is different from the other two: 1, 2, or 3?","Suara mana yang berbeda dari dua lainnya: 1, 2, atau 3?"

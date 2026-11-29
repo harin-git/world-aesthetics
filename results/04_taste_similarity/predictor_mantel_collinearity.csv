@@ -1,0 +1,16 @@
+var1,var2,var1_lab,var2_lab,r,n_countries
+glo,edu,KOFGI,Education,0.5887402494534797,59
+glo,lang,KOFGI,Language,0.14588709810874576,60
+glo,rel,KOFGI,Religion,0.014708468825189405,60
+glo,geo,KOFGI,Geography,0.08347712937777166,60
+edu,lang,Education,Language,0.20677340184394097,60
+edu,rel,Education,Religion,0.10803098040546612,60
+edu,geo,Education,Geography,0.12560006870618576,60
+lang,rel,Language,Religion,0.5567305346905768,61
+lang,geo,Language,Geography,0.3336913110772516,61
+rel,geo,Religion,Geography,0.21925492389288465,61
+glo,glo,KOFGI,KOFGI,1,
+edu,edu,Education,Education,1,
+lang,lang,Language,Language,1,
+rel,rel,Religion,Religion,1,
+geo,geo,Geography,Geography,1,

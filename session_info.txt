@@ -1,0 +1,25 @@
+# R and package versions on the analysis machine when this release was built.
+# Packages listed are those the analysis scripts load.
+
+R version 4.6.0 (2026-04-24) 
+
+MASS         7.3.65
+countrycode  1.9.0
+dplyr        1.2.1
+farver       2.1.2
+fields       17.3
+gam          1.22.7
+ggh4x        0.3.1
+ggrepel      0.9.8
+ggtext       0.2.0
+ggthemes     5.2.0
+haven        2.5.5
+jsonlite     2.0.0
+lsa          0.73.4
+patchwork    1.3.2
+purrr        1.2.2
+rstatix      1.1.0
+scales       1.4.0
+tidyr        1.3.2
+tidyverse    2.0.0
+uwot         0.2.5

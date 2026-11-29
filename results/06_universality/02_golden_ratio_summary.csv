@@ -1,0 +1,2 @@
+hypothesis_id,raw_n_sig,n_online,raw_rate,binom_p,binom_ci_lower,binom_ci_upper,fdr_n_sig,fdr_rate,tsimane_effect,tsimane_p_value,tsimane_p_value_two
+02_golden_ratio,2,61,0.03278688524590164,0.8157208040521918,0.005856750321270632,1,0,0,-0.05749823734117328,0.8347165283471653,0.3307669233076692

@@ -1,0 +1,42 @@
+key,en,translation
+colour_combination,colour_combination,цветовая комбинация
+shape,shape,форма
+chord,chord,аккорд
+melody,melody,мелодия
+curvature,curvature,кривизна
+custom_yes,Yes,Да
+custom_no,No,Нет
+main_question,How much do you like this {EXPERIMENT_TYPE_TEXT} from a scale of <strong>1 (not at all) to {POINT_SCALE} (very much)?</strong>,"Насколько вам нравится эта {EXPERIMENT_TYPE_TEXT} по шкале от <strong>1 (совсем не нравится) до {POINT_SCALE} (очень нравится)?</strong>"
+colour_info1,This experiment requires seeing different colours on the monitor.,"Для этого эксперимента требуется различать разные цвета на мониторе."
+colour_info2,First we will test if you can see the displayed colours and numbers correctly.,"Сначала мы проверим, правильно ли вы видите отображаемые цвета и числа."
+colour_blind_question,Have you been diagnosed with colour blindness?,"Был ли у вас диагностирован дальтонизм?"
+night_light_warning1,<strong>Warning:</strong> Please turn off any night light / blue light filter mode on your device.,"<strong>Внимание:</strong> Пожалуйста, отключите режим ночного освещения / фильтр синего света на вашем устройстве."
+night_light_warning2,These modes affect colour display and will impact the experiment.,"Эти режимы влияют на отображение цветов и повлияют на результаты эксперимента."
+brightness_check_info1,This experiment requires accurate colour display.,"Для этого эксперимента требуется точное отображение цветов."
+brightness_check_info2,<strong>Please adjust your screen brightness</strong> until you can clearly see all squares below.,"<strong>Пожалуйста, отрегулируйте яркость экрана</strong> так, чтобы четко видеть все квадраты ниже."
+brightness_check_info3,How many grey squares can you see?,"Сколько серых квадратов вы видите?"
+headphone_info1,This experiment requires wearing headphones.,"Для этого эксперимента требуются наушники."
+headphone_info2,Please wear headphones for the duration of the experiment.,"Пожалуйста, используйте наушники на протяжении всего эксперимента."
+headphone_info3,I'm wearing headphones,"Я использую наушники"
+start_warning_info1,There is no right answer but our experiment tracks your performance.,"Правильных ответов нет, но наш эксперимент отслеживает ваши действия."
+start_warning_info2,We check your consistency. Experiment will terminate early if we detect dishonest behavior.,"Мы проверяем вашу последовательность. Эксперимент будет прерван досрочно, если мы обнаружим недобросовестное поведение."
+start_warning_info3,Best way to complete the experiment is to provide sincere answers.,"Лучший способ пройти эксперимент - давать искренние ответы."
+start_warning_info4,I got it!,"Понятно!"
+for_science_info1,Would you say you answered questions in this study sincerely without randomly clicking?,"Можете ли вы сказать, что отвечали на вопросы в этом исследовании искренне, не нажимая случайные ответы?"
+for_science_info2,Your answer will not affect your payment nor your future participations (it's for the sake of science!),"Ваш ответ не повлияет на оплату или будущее участие (это для науки!)"
+listen_sounds,listen to sounds,"прослушать звуки"
+must_use_headphones,Must use Headphones,"Требуются наушники"
+see_images,see images,"посмотреть изображения"
+study_title,"{STIMULI_TYPE} and tell us how much you like them ({HEADPHONE}Chrome browser only, {ESTIMATE_TIME} minutes, £{PAYMENT})","{STIMULI_TYPE} и скажите нам, насколько они вам нравятся ({HEADPHONE}только браузер Chrome, {ESTIMATE_TIME} минут, £{PAYMENT})"
+study_description1,You will {STIMULI_TYPE} and judge how much you like them ({HEADPHONE}Chrome browser required).,"Вы будете {STIMULI_TYPE} и оценивать, насколько они вам нравятся ({HEADPHONE}требуется браузер Chrome)."
+study_description2,We recommend opening the experiment in an incognito window in Chrome because some browser add-ons can break the experiment.,"Рекомендуем открыть эксперимент в режиме инкогнито Chrome, так как некоторые расширения браузера могут нарушить работу эксперимента."
+study_description3,"If you have any questions or concerns, please contact us through Prolific.","Если у вас есть вопросы или concerns, пожалуйста, свяжитесь с нами через Prolific."
+exp_start_info1,"Get ready, you will now start the experiment!","Приготовьтесь, сейчас начнется эксперимент!"
+exp_start_info2,You will {STIMULI_TYPE} and be asked to rate <b>how much you like them</b>.,"Вы будете {STIMULI_TYPE} и оценивать <b>насколько они вам нравятся</b>."
+exp_start_info3,Let's go!,"Начнем!"
+exp_end_info1,Congrats! You have completed the experiment.,"Поздравляем! Вы завершили эксперимент."
+exp_end_info2,"Before you go, we would like to ask you some questions about your basic demographics.","Прежде чем закончить, мы хотели бы задать вам несколько вопросов о ваших демографических данных."
+antiphase_question,"Which sound is the quietest? 1, 2, or 3?","Какой звук самый тихий? 1, 2 или 3?"
+volume_calibration1,Please listen to the following sound and adjust your computer's output volume until it is at a comfortable level.,"Пожалуйста, прослушайте следующий звук и отрегулируйте громкость компьютера до комфортного уровня."
+volume_calibration2,"If you can't hear anything, there may be a problem with your playback configuration or your internet connection. You can refresh the page to try loading the audio again.","Если вы ничего не слышите, возможно, проблема в настройках воспроизведения или интернет-соединении. Вы можете обновить страницу, чтобы попробовать загрузить аудио снова."
+beep_headphone_test,"Which sound is different from the other two: 1, 2, or 3?","Какой звук отличается от двух других: 1, 2 или 3?"

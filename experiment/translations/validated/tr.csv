@@ -1,0 +1,42 @@
+key,en,translation
+colour_combination,colour_combination,Renk kombinasyonu
+shape,shape,Şekil
+chord,chord,Akor
+melody,melody,Melodi
+curvature,curvature,Eğrilik
+custom_yes,Yes,Evet
+custom_no,No,Hayır
+main_question,How much do you like this {EXPERIMENT_TYPE_TEXT} from a scale of <strong>1 (not at all) to {POINT_SCALE} (very much)?</strong>,"Bu {EXPERIMENT_TYPE_TEXT}'u <strong>1 (hiç beğenmedim) ile {POINT_SCALE} (çok beğendim)</strong> arasında ne kadar beğendiniz?"
+colour_info1,This experiment requires seeing different colours on the monitor.,"Bu deney, monitörde farklı renkleri görebilmenizi gerektiriyor."
+colour_info2,First we will test if you can see the displayed colours and numbers correctly.,"Önce, gösterilen renkleri ve sayıları doğru görüp göremediğinizi test edeceğiz."
+colour_blind_question,Have you been diagnosed with colour blindness?,Renk körlüğü teşhisi aldınız mı?
+night_light_warning1,<strong>Warning:</strong> Please turn off any night light / blue light filter mode on your device.,"<strong>Uyarı:</strong> Lütfen cihazınızdaki gece ışığı / mavi ışık filtresi modunu kapatın."
+night_light_warning2,These modes affect colour display and will impact the experiment.,"Bu modlar renk görüntülemeyi etkiler ve deneyi etkileyecektir."
+brightness_check_info1,This experiment requires accurate colour display.,Bu deney doğru renk görüntüleme gerektirir.
+brightness_check_info2,<strong>Please adjust your screen brightness</strong> until you can clearly see all squares below.,"<strong>Lütfen ekran parlaklığınızı</strong> aşağıdaki tüm kareleri net görebilene kadar ayarlayın."
+brightness_check_info3,How many grey squares can you see?,Kaç tane gri kare görebiliyorsunuz?
+headphone_info1,This experiment requires wearing headphones.,Bu deney kulaklık kullanmanızı gerektiriyor.
+headphone_info2,Please wear headphones for the duration of the experiment.,Lütfen deney boyunca kulaklık takın.
+headphone_info3,I'm wearing headphones,Kulaklık takıyorum
+start_warning_info1,There is no right answer but our experiment tracks your performance.,"Doğru cevap yok ama deneyimiz performansınızı takip ediyor."
+start_warning_info2,We check your consistency. Experiment will terminate early if we detect dishonest behavior.,"Tutarlılığınızı kontrol ediyoruz. Dürüst olmayan davranış tespit edersek deney erken sonlandırılacak."
+start_warning_info3,Best way to complete the experiment is to provide sincere answers.,"Deneyi tamamlamanın en iyi yolu samimi cevaplar vermektir."
+start_warning_info4,I got it!,Anladım!
+for_science_info1,Would you say you answered questions in this study sincerely without randomly clicking?,"Bu çalışmadaki soruları rastgele tıklamadan samimiyetle cevapladığınızı söyleyebilir misiniz?"
+for_science_info2,Your answer will not affect your payment nor your future participations (it's for the sake of science!),"Cevabınız ödemenizi veya gelecekteki katılımlarınızı etkilemeyecektir (bilim için!)"
+listen_sounds,listen to sounds,sesleri dinle
+must_use_headphones,Must use Headphones,Kulaklık kullanımı zorunludur
+see_images,see images,görselleri gör
+study_title,"{STIMULI_TYPE} and tell us how much you like them ({HEADPHONE}Chrome browser only, {ESTIMATE_TIME} minutes, £{PAYMENT})","{STIMULI_TYPE} ve beğeni dereceniz ({HEADPHONE}Chrome, {ESTIMATE_TIME} dk, £{PAYMENT})"
+study_description1,You will {STIMULI_TYPE} and judge how much you like them ({HEADPHONE}Chrome browser required).,"Siz {STIMULI_TYPE} ve ne kadar beğendiğinizi değerlendireceksiniz ({HEADPHONE}Chrome tarayıcı gerekli)."
+study_description2,We recommend opening the experiment in an incognito window in Chrome because some browser add-ons can break the experiment.,"Bazı tarayıcı eklentileri deneyi bozabileceğinden, deneyi Chrome'da gizli pencerede açmanızı öneririz."
+study_description3,"If you have any questions or concerns, please contact us through Prolific.","Herhangi bir sorunuz veya endişeniz varsa, lütfen Prolific üzerinden bizimle iletişime geçin."
+exp_start_info1,"Get ready, you will now start the experiment!","Hazır olun, deney şimdi başlayacak!"
+exp_start_info2,You will {STIMULI_TYPE} and be asked to rate <b>how much you like them</b>.,"Siz {STIMULI_TYPE} ve <b>ne kadar beğendiğinizi</b> değerlendirmeniz istenecek."
+exp_start_info3,Let's go!,Başlayalım!
+exp_end_info1,Congrats! You have completed the experiment.,"Tebrikler! Deneyi tamamladınız."
+exp_end_info2,"Before you go, we would like to ask you some questions about your basic demographics.","Gitmeden önce, sizden temel demografik bilgilerinizle ilgili birkaç soru sormak istiyoruz."
+antiphase_question,"Which sound is the quietest? 1, 2, or 3?","En sessiz ses hangisi? 1, 2, veya 3?"
+volume_calibration1,Please listen to the following sound and adjust your computer's output volume until it is at a comfortable level.,"Lütfen aşağıdaki sesi dinleyin ve bilgisayarınızın ses seviyesini rahat bir seviyeye ayarlayın."
+volume_calibration2,"If you can't hear anything, there may be a problem with your playback configuration or your internet connection. You can refresh the page to try loading the audio again.","Hiçbir şey duyamıyorsanız, oynatma yapılandırmanızda veya internet bağlantınızda bir sorun olabilir. Sesi yeniden yüklemek için sayfayı yenileyebilirsiniz."
+beep_headphone_test,"Which sound is different from the other two: 1, 2, or 3?","Diğer ikisinden farklı olan ses hangisi: 1, 2, veya 3?"

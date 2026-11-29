@@ -1,0 +1,7 @@
+predictor,predictor_label,n_hypotheses_tested,n_significant,proportion_significant
+glo,KOFGI,15,7,0.4666666666666667
+hdi,HDI,15,6,0.4
+urb,Urbanisation,15,5,0.3333333333333333
+edu,Education,15,5,0.3333333333333333
+gdp,GDP,15,4,0.26666666666666666
+web,Internet Penetration,15,7,0.4666666666666667

@@ -1,0 +1,2 @@
+hypothesis_id,raw_n_sig,n_online,raw_rate,binom_p,binom_ci_lower,binom_ci_upper,fdr_n_sig,fdr_rate,tsimane_effect,tsimane_p_value,tsimane_p_value_two
+11_consonance,60,61,0.9836065573770492,5.030698080332808e-77,0.9245779679694984,1,60,0.9836065573770492,0.0944254943095098,0.029597040295970403,0.059194080591940805

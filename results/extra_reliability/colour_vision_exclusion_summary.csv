@@ -1,0 +1,2 @@
+n_participants,n_missing_ishihara,n_missing_self_report,n_fails_ishihara,n_reports_colour_blind,n_excluded,pct_excluded,n_countries,r_median,r_min,r_min_country,r_max,r_global_online
+6200,0,0,340,395,631,10.17741935483871,60,0.996313721015045,0.9076850698315292,LV,0.9991455150424696,0.9998357696029091

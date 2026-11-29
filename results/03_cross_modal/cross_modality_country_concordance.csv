@@ -1,0 +1,611 @@
+iso2,country_short,region,modality1,modality2,pair_type,n_partners,r
+AR,Argentina,Latin America & Caribbean,chord,melody,Auditory–auditory,60,0.5819016111923861
+AR,Argentina,Latin America & Caribbean,colour,chord,Cross-sense,59,0.08562474215792779
+AR,Argentina,Latin America & Caribbean,colour,melody,Cross-sense,59,-0.01584154169017121
+AR,Argentina,Latin America & Caribbean,curvature,chord,Cross-sense,60,-0.12800913807439074
+AR,Argentina,Latin America & Caribbean,curvature,colour,Visual–visual,59,0.053569760024731974
+AR,Argentina,Latin America & Caribbean,curvature,melody,Cross-sense,60,-0.0740996965910323
+AR,Argentina,Latin America & Caribbean,shape,chord,Cross-sense,60,0.043031126679619836
+AR,Argentina,Latin America & Caribbean,shape,colour,Visual–visual,59,-0.09481889390220624
+AR,Argentina,Latin America & Caribbean,shape,curvature,Visual–visual,60,0.41371110114774357
+AR,Argentina,Latin America & Caribbean,shape,melody,Cross-sense,60,-0.05340847138062667
+AU,Australia,East Asia & Pacific,chord,melody,Auditory–auditory,60,0.6034383060565337
+AU,Australia,East Asia & Pacific,colour,chord,Cross-sense,59,0.095511503261261
+AU,Australia,East Asia & Pacific,colour,melody,Cross-sense,59,0.05704981164854883
+AU,Australia,East Asia & Pacific,curvature,chord,Cross-sense,60,-0.03313063778248818
+AU,Australia,East Asia & Pacific,curvature,colour,Visual–visual,59,-0.13165379499987104
+AU,Australia,East Asia & Pacific,curvature,melody,Cross-sense,60,-0.008764651153973662
+AU,Australia,East Asia & Pacific,shape,chord,Cross-sense,60,0.05845181162459219
+AU,Australia,East Asia & Pacific,shape,colour,Visual–visual,59,0.06309806187505908
+AU,Australia,East Asia & Pacific,shape,curvature,Visual–visual,60,0.2315509463596441
+AU,Australia,East Asia & Pacific,shape,melody,Cross-sense,60,0.01923855396051023
+BG,Bulgaria,Europe & Central Asia,chord,melody,Auditory–auditory,60,0.7073097721558078
+BG,Bulgaria,Europe & Central Asia,colour,chord,Cross-sense,59,-0.10915941507654481
+BG,Bulgaria,Europe & Central Asia,colour,melody,Cross-sense,59,-0.1344226283871246
+BG,Bulgaria,Europe & Central Asia,curvature,chord,Cross-sense,60,-0.26326275052985076
+BG,Bulgaria,Europe & Central Asia,curvature,colour,Visual–visual,59,0.1351054297309403
+BG,Bulgaria,Europe & Central Asia,curvature,melody,Cross-sense,60,-0.18110784303732547
+BG,Bulgaria,Europe & Central Asia,shape,chord,Cross-sense,60,-0.07722685729698862
+BG,Bulgaria,Europe & Central Asia,shape,colour,Visual–visual,59,0.05560857718097516
+BG,Bulgaria,Europe & Central Asia,shape,curvature,Visual–visual,60,0.428737355953737
+BG,Bulgaria,Europe & Central Asia,shape,melody,Cross-sense,60,-0.0514021465947055
+BO,Bolivia,Latin America & Caribbean,chord,melody,Auditory–auditory,60,-0.3417878611348114
+BO,Bolivia,Latin America & Caribbean,colour,chord,Cross-sense,59,0.1560226472642017
+BO,Bolivia,Latin America & Caribbean,colour,melody,Cross-sense,59,0.05060490524870964
+BO,Bolivia,Latin America & Caribbean,curvature,chord,Cross-sense,60,0.2786445318422683
+BO,Bolivia,Latin America & Caribbean,curvature,colour,Visual–visual,59,0.09920465744985767
+BO,Bolivia,Latin America & Caribbean,curvature,melody,Cross-sense,60,-0.0020891808740437813
+BO,Bolivia,Latin America & Caribbean,shape,chord,Cross-sense,60,0.04959696336286797
+BO,Bolivia,Latin America & Caribbean,shape,colour,Visual–visual,59,-0.10352653448316444
+BO,Bolivia,Latin America & Caribbean,shape,curvature,Visual–visual,60,0.4870426698299005
+BO,Bolivia,Latin America & Caribbean,shape,melody,Cross-sense,60,-0.01505008074405713
+BR,Brazil,Latin America & Caribbean,chord,melody,Auditory–auditory,60,-0.04345951065401485
+BR,Brazil,Latin America & Caribbean,colour,chord,Cross-sense,59,0.1897371176410507
+BR,Brazil,Latin America & Caribbean,colour,melody,Cross-sense,59,0.03591806182060415
+BR,Brazil,Latin America & Caribbean,curvature,chord,Cross-sense,60,0.4104211874670622
+BR,Brazil,Latin America & Caribbean,curvature,colour,Visual–visual,59,0.23074364482865037
+BR,Brazil,Latin America & Caribbean,curvature,melody,Cross-sense,60,0.04460233420266694
+BR,Brazil,Latin America & Caribbean,shape,chord,Cross-sense,60,-0.013539969936503273
+BR,Brazil,Latin America & Caribbean,shape,colour,Visual–visual,59,0.07438460340356731
+BR,Brazil,Latin America & Caribbean,shape,curvature,Visual–visual,60,0.22989367664734991
+BR,Brazil,Latin America & Caribbean,shape,melody,Cross-sense,60,0.0177880917442363
+CA,Canada,North America,chord,melody,Auditory–auditory,60,0.5138498300837756
+CA,Canada,North America,colour,chord,Cross-sense,59,0.30521163691279224
+CA,Canada,North America,colour,melody,Cross-sense,59,0.12827074032136648
+CA,Canada,North America,curvature,chord,Cross-sense,60,0.37718715311861756
+CA,Canada,North America,curvature,colour,Visual–visual,59,0.21123349488014947
+CA,Canada,North America,curvature,melody,Cross-sense,60,0.3148050677359748
+CA,Canada,North America,shape,chord,Cross-sense,60,-3.01305185233483e-4
+CA,Canada,North America,shape,colour,Visual–visual,59,0.07534437350945167
+CA,Canada,North America,shape,curvature,Visual–visual,60,0.21006146145236998
+CA,Canada,North America,shape,melody,Cross-sense,60,-0.2306154658406909
+CL,Chile,Latin America & Caribbean,chord,melody,Auditory–auditory,60,0.5902932510228545
+CL,Chile,Latin America & Caribbean,colour,chord,Cross-sense,59,0.1348056139020309
+CL,Chile,Latin America & Caribbean,colour,melody,Cross-sense,59,0.020531152090832862
+CL,Chile,Latin America & Caribbean,curvature,chord,Cross-sense,60,-0.09229685885285013
+CL,Chile,Latin America & Caribbean,curvature,colour,Visual–visual,59,0.014709982659209973
+CL,Chile,Latin America & Caribbean,curvature,melody,Cross-sense,60,-0.14961766567684742
+CL,Chile,Latin America & Caribbean,shape,chord,Cross-sense,60,0.07424979738190839
+CL,Chile,Latin America & Caribbean,shape,colour,Visual–visual,59,0.07724524216037751
+CL,Chile,Latin America & Caribbean,shape,curvature,Visual–visual,60,0.4485940258448436
+CL,Chile,Latin America & Caribbean,shape,melody,Cross-sense,60,-0.028572614629585838
+CN,China,East Asia & Pacific,chord,melody,Auditory–auditory,60,0.6501418005494052
+CN,China,East Asia & Pacific,colour,chord,Cross-sense,59,-0.004014751075804098
+CN,China,East Asia & Pacific,colour,melody,Cross-sense,59,-0.019198708104000838
+CN,China,East Asia & Pacific,curvature,chord,Cross-sense,60,-0.07954520989226978
+CN,China,East Asia & Pacific,curvature,colour,Visual–visual,59,0.13627068344464244
+CN,China,East Asia & Pacific,curvature,melody,Cross-sense,60,-0.11042889343058597
+CN,China,East Asia & Pacific,shape,chord,Cross-sense,60,-0.1571774305867525
+CN,China,East Asia & Pacific,shape,colour,Visual–visual,59,0.05849966168951578
+CN,China,East Asia & Pacific,shape,curvature,Visual–visual,60,0.444883978744419
+CN,China,East Asia & Pacific,shape,melody,Cross-sense,60,-0.0074618117534661545
+CO,Colombia,Latin America & Caribbean,chord,melody,Auditory–auditory,60,0.4955450997361774
+CO,Colombia,Latin America & Caribbean,colour,chord,Cross-sense,59,0.04667077410830062
+CO,Colombia,Latin America & Caribbean,colour,melody,Cross-sense,59,0.005349253016043488
+CO,Colombia,Latin America & Caribbean,curvature,chord,Cross-sense,60,-0.05945461962811066
+CO,Colombia,Latin America & Caribbean,curvature,colour,Visual–visual,59,-0.15720076557364335
+CO,Colombia,Latin America & Caribbean,curvature,melody,Cross-sense,60,0.07223106785977311
+CO,Colombia,Latin America & Caribbean,shape,chord,Cross-sense,60,0.12064920846907091
+CO,Colombia,Latin America & Caribbean,shape,colour,Visual–visual,59,-0.011583819942622909
+CO,Colombia,Latin America & Caribbean,shape,curvature,Visual–visual,60,0.31246589804498553
+CO,Colombia,Latin America & Caribbean,shape,melody,Cross-sense,60,0.015843784739276615
+CR,Costa Rica,Latin America & Caribbean,chord,melody,Auditory–auditory,60,0.4926029344498626
+CR,Costa Rica,Latin America & Caribbean,colour,chord,Cross-sense,59,0.10373539928726452
+CR,Costa Rica,Latin America & Caribbean,colour,melody,Cross-sense,59,0.024787709955640058
+CR,Costa Rica,Latin America & Caribbean,curvature,chord,Cross-sense,60,-0.07378477677893526
+CR,Costa Rica,Latin America & Caribbean,curvature,colour,Visual–visual,59,0.0718702018022768
+CR,Costa Rica,Latin America & Caribbean,curvature,melody,Cross-sense,60,-0.08480329854069941
+CR,Costa Rica,Latin America & Caribbean,shape,chord,Cross-sense,60,-0.08072147719621589
+CR,Costa Rica,Latin America & Caribbean,shape,colour,Visual–visual,59,0.01346058676452083
+CR,Costa Rica,Latin America & Caribbean,shape,curvature,Visual–visual,60,0.34034414736122365
+CR,Costa Rica,Latin America & Caribbean,shape,melody,Cross-sense,60,0.01134815660992067
+CZ,Czechia,Europe & Central Asia,chord,melody,Auditory–auditory,60,0.392579654103757
+CZ,Czechia,Europe & Central Asia,colour,chord,Cross-sense,59,0.07460296502413827
+CZ,Czechia,Europe & Central Asia,colour,melody,Cross-sense,59,-0.00644659310120229
+CZ,Czechia,Europe & Central Asia,curvature,chord,Cross-sense,60,-0.044522526793448425
+CZ,Czechia,Europe & Central Asia,curvature,colour,Visual–visual,59,0.10093340856288924
+CZ,Czechia,Europe & Central Asia,curvature,melody,Cross-sense,60,0.134914931758621
+CZ,Czechia,Europe & Central Asia,shape,chord,Cross-sense,60,0.02662317955083306
+CZ,Czechia,Europe & Central Asia,shape,colour,Visual–visual,59,0.21235204030960755
+CZ,Czechia,Europe & Central Asia,shape,curvature,Visual–visual,60,0.27917446014328223
+CZ,Czechia,Europe & Central Asia,shape,melody,Cross-sense,60,0.2724451381949996
+DE,Germany,Europe & Central Asia,chord,melody,Auditory–auditory,60,0.7184870058353828
+DE,Germany,Europe & Central Asia,colour,chord,Cross-sense,59,0.2551084832212816
+DE,Germany,Europe & Central Asia,colour,melody,Cross-sense,59,0.27978581857256185
+DE,Germany,Europe & Central Asia,curvature,chord,Cross-sense,60,0.29632170162339716
+DE,Germany,Europe & Central Asia,curvature,colour,Visual–visual,59,0.10125667169758341
+DE,Germany,Europe & Central Asia,curvature,melody,Cross-sense,60,0.2895798832520275
+DE,Germany,Europe & Central Asia,shape,chord,Cross-sense,60,0.20842745020209225
+DE,Germany,Europe & Central Asia,shape,colour,Visual–visual,59,0.19293923734814375
+DE,Germany,Europe & Central Asia,shape,curvature,Visual–visual,60,0.15727100880786185
+DE,Germany,Europe & Central Asia,shape,melody,Cross-sense,60,0.3160706670034776
+DK,Denmark,Europe & Central Asia,chord,melody,Auditory–auditory,60,0.7113854570778206
+DK,Denmark,Europe & Central Asia,colour,chord,Cross-sense,59,0.2706486214629708
+DK,Denmark,Europe & Central Asia,colour,melody,Cross-sense,59,0.291172501381661
+DK,Denmark,Europe & Central Asia,curvature,chord,Cross-sense,60,0.4260486335404447
+DK,Denmark,Europe & Central Asia,curvature,colour,Visual–visual,59,0.16280458217666388
+DK,Denmark,Europe & Central Asia,curvature,melody,Cross-sense,60,0.3148491465132923
+DK,Denmark,Europe & Central Asia,shape,chord,Cross-sense,60,0.1868344436263776
+DK,Denmark,Europe & Central Asia,shape,colour,Visual–visual,59,0.1664558406842502
+DK,Denmark,Europe & Central Asia,shape,curvature,Visual–visual,60,0.33916955836774554
+DK,Denmark,Europe & Central Asia,shape,melody,Cross-sense,60,0.3489467037761397
+DO,Dominican Rep.,Latin America & Caribbean,chord,melody,Auditory–auditory,60,0.1693099955234919
+DO,Dominican Rep.,Latin America & Caribbean,colour,chord,Cross-sense,59,7.814225992691908e-4
+DO,Dominican Rep.,Latin America & Caribbean,colour,melody,Cross-sense,59,0.19077483289212863
+DO,Dominican Rep.,Latin America & Caribbean,curvature,chord,Cross-sense,60,-0.25658845663026747
+DO,Dominican Rep.,Latin America & Caribbean,curvature,colour,Visual–visual,59,0.14932849775566798
+DO,Dominican Rep.,Latin America & Caribbean,curvature,melody,Cross-sense,60,0.1657639733010156
+DO,Dominican Rep.,Latin America & Caribbean,shape,chord,Cross-sense,60,0.006121712190934459
+DO,Dominican Rep.,Latin America & Caribbean,shape,colour,Visual–visual,59,0.046786069401677316
+DO,Dominican Rep.,Latin America & Caribbean,shape,curvature,Visual–visual,60,0.3205746745095373
+DO,Dominican Rep.,Latin America & Caribbean,shape,melody,Cross-sense,60,0.01866055215496203
+EC,Ecuador,Latin America & Caribbean,chord,melody,Auditory–auditory,60,0.5082061867874811
+EC,Ecuador,Latin America & Caribbean,colour,chord,Cross-sense,,
+EC,Ecuador,Latin America & Caribbean,colour,melody,Cross-sense,,
+EC,Ecuador,Latin America & Caribbean,curvature,chord,Cross-sense,60,-0.18324727593288181
+EC,Ecuador,Latin America & Caribbean,curvature,colour,Visual–visual,,
+EC,Ecuador,Latin America & Caribbean,curvature,melody,Cross-sense,60,-0.17584988567674978
+EC,Ecuador,Latin America & Caribbean,shape,chord,Cross-sense,60,0.06384030855925366
+EC,Ecuador,Latin America & Caribbean,shape,colour,Visual–visual,,
+EC,Ecuador,Latin America & Caribbean,shape,curvature,Visual–visual,60,0.33996196943821694
+EC,Ecuador,Latin America & Caribbean,shape,melody,Cross-sense,60,0.02923852362014294
+EE,Estonia,Europe & Central Asia,chord,melody,Auditory–auditory,60,0.07581141648196861
+EE,Estonia,Europe & Central Asia,colour,chord,Cross-sense,59,0.09628091155560847
+EE,Estonia,Europe & Central Asia,colour,melody,Cross-sense,59,0.05379165381086345
+EE,Estonia,Europe & Central Asia,curvature,chord,Cross-sense,60,0.34201683659645066
+EE,Estonia,Europe & Central Asia,curvature,colour,Visual–visual,59,0.12267929827033128
+EE,Estonia,Europe & Central Asia,curvature,melody,Cross-sense,60,0.2115423212308037
+EE,Estonia,Europe & Central Asia,shape,chord,Cross-sense,60,0.2313760098126743
+EE,Estonia,Europe & Central Asia,shape,colour,Visual–visual,59,0.007582082264348577
+EE,Estonia,Europe & Central Asia,shape,curvature,Visual–visual,60,0.14056871829720538
+EE,Estonia,Europe & Central Asia,shape,melody,Cross-sense,60,0.3425572896797875
+EG,Egypt,Middle East & North Africa,chord,melody,Auditory–auditory,60,0.01474095874275058
+EG,Egypt,Middle East & North Africa,colour,chord,Cross-sense,59,0.055760076088522126
+EG,Egypt,Middle East & North Africa,colour,melody,Cross-sense,59,-0.17345207589295833
+EG,Egypt,Middle East & North Africa,curvature,chord,Cross-sense,60,0.007162285244681717
+EG,Egypt,Middle East & North Africa,curvature,colour,Visual–visual,59,-0.1642933794212586
+EG,Egypt,Middle East & North Africa,curvature,melody,Cross-sense,60,0.22792523290862016
+EG,Egypt,Middle East & North Africa,shape,chord,Cross-sense,60,0.10387915336688797
+EG,Egypt,Middle East & North Africa,shape,colour,Visual–visual,59,0.04958807761503506
+EG,Egypt,Middle East & North Africa,shape,curvature,Visual–visual,60,0.25654992819172723
+EG,Egypt,Middle East & North Africa,shape,melody,Cross-sense,60,-0.055311060000880784
+FI,Finland,Europe & Central Asia,chord,melody,Auditory–auditory,60,0.7585472044002323
+FI,Finland,Europe & Central Asia,colour,chord,Cross-sense,59,0.07957666996779862
+FI,Finland,Europe & Central Asia,colour,melody,Cross-sense,59,0.05628639925947745
+FI,Finland,Europe & Central Asia,curvature,chord,Cross-sense,60,0.3667155181273383
+FI,Finland,Europe & Central Asia,curvature,colour,Visual–visual,59,0.1101571080590125
+FI,Finland,Europe & Central Asia,curvature,melody,Cross-sense,60,0.3390631507998906
+FI,Finland,Europe & Central Asia,shape,chord,Cross-sense,60,0.1335171393326543
+FI,Finland,Europe & Central Asia,shape,colour,Visual–visual,59,-0.1251135004237338
+FI,Finland,Europe & Central Asia,shape,curvature,Visual–visual,60,0.2866771297994343
+FI,Finland,Europe & Central Asia,shape,melody,Cross-sense,60,0.19036795499699766
+FR,France,Europe & Central Asia,chord,melody,Auditory–auditory,60,-0.07477059072050822
+FR,France,Europe & Central Asia,colour,chord,Cross-sense,59,0.21463164003721855
+FR,France,Europe & Central Asia,colour,melody,Cross-sense,59,-0.03333601268156412
+FR,France,Europe & Central Asia,curvature,chord,Cross-sense,60,0.1388495531622982
+FR,France,Europe & Central Asia,curvature,colour,Visual–visual,59,-0.0780687450259346
+FR,France,Europe & Central Asia,curvature,melody,Cross-sense,60,0.08389885496475338
+FR,France,Europe & Central Asia,shape,chord,Cross-sense,60,0.3499254696716254
+FR,France,Europe & Central Asia,shape,colour,Visual–visual,59,-0.04475030258494831
+FR,France,Europe & Central Asia,shape,curvature,Visual–visual,60,0.2602682592989433
+FR,France,Europe & Central Asia,shape,melody,Cross-sense,60,0.15284204055143238
+GB,UK,Europe & Central Asia,chord,melody,Auditory–auditory,60,0.6465086265860972
+GB,UK,Europe & Central Asia,colour,chord,Cross-sense,59,0.13449099142910487
+GB,UK,Europe & Central Asia,colour,melody,Cross-sense,59,-0.010757336441270478
+GB,UK,Europe & Central Asia,curvature,chord,Cross-sense,60,-0.0328622445255451
+GB,UK,Europe & Central Asia,curvature,colour,Visual–visual,59,-0.19392234502878192
+GB,UK,Europe & Central Asia,curvature,melody,Cross-sense,60,0.06496337521057478
+GB,UK,Europe & Central Asia,shape,chord,Cross-sense,60,-0.004455555813529635
+GB,UK,Europe & Central Asia,shape,colour,Visual–visual,59,-0.11132227561021499
+GB,UK,Europe & Central Asia,shape,curvature,Visual–visual,60,0.3091488119384737
+GB,UK,Europe & Central Asia,shape,melody,Cross-sense,60,-0.03705032746188367
+GH,Ghana,Sub-Saharan Africa,chord,melody,Auditory–auditory,60,0.7221124544947811
+GH,Ghana,Sub-Saharan Africa,colour,chord,Cross-sense,59,0.03326636721294327
+GH,Ghana,Sub-Saharan Africa,colour,melody,Cross-sense,59,0.02073581110280912
+GH,Ghana,Sub-Saharan Africa,curvature,chord,Cross-sense,60,0.06393678169665004
+GH,Ghana,Sub-Saharan Africa,curvature,colour,Visual–visual,59,-0.1601096606749124
+GH,Ghana,Sub-Saharan Africa,curvature,melody,Cross-sense,60,0.09039460988338753
+GH,Ghana,Sub-Saharan Africa,shape,chord,Cross-sense,60,0.009886507865579508
+GH,Ghana,Sub-Saharan Africa,shape,colour,Visual–visual,59,0.023493318081636624
+GH,Ghana,Sub-Saharan Africa,shape,curvature,Visual–visual,60,0.18560380229373918
+GH,Ghana,Sub-Saharan Africa,shape,melody,Cross-sense,60,-0.013373806845437201
+GR,Greece,Europe & Central Asia,chord,melody,Auditory–auditory,60,-0.14191316648479227
+GR,Greece,Europe & Central Asia,colour,chord,Cross-sense,59,0.3446407873511502
+GR,Greece,Europe & Central Asia,colour,melody,Cross-sense,59,-0.11161916602192033
+GR,Greece,Europe & Central Asia,curvature,chord,Cross-sense,60,0.17320748557854304
+GR,Greece,Europe & Central Asia,curvature,colour,Visual–visual,59,0.03429126705992869
+GR,Greece,Europe & Central Asia,curvature,melody,Cross-sense,60,0.12256626613426869
+GR,Greece,Europe & Central Asia,shape,chord,Cross-sense,60,-0.002523779060769875
+GR,Greece,Europe & Central Asia,shape,colour,Visual–visual,59,0.011069563657321167
+GR,Greece,Europe & Central Asia,shape,curvature,Visual–visual,60,0.30599954971907467
+GR,Greece,Europe & Central Asia,shape,melody,Cross-sense,60,-0.015510539696019418
+GT,Guatemala,Latin America & Caribbean,chord,melody,Auditory–auditory,60,0.5658149756272898
+GT,Guatemala,Latin America & Caribbean,colour,chord,Cross-sense,59,0.07147710672730159
+GT,Guatemala,Latin America & Caribbean,colour,melody,Cross-sense,59,0.1016111918058303
+GT,Guatemala,Latin America & Caribbean,curvature,chord,Cross-sense,60,0.18384122931672528
+GT,Guatemala,Latin America & Caribbean,curvature,colour,Visual–visual,59,0.050879900884907896
+GT,Guatemala,Latin America & Caribbean,curvature,melody,Cross-sense,60,0.07987273895618455
+GT,Guatemala,Latin America & Caribbean,shape,chord,Cross-sense,60,-0.016616632555207494
+GT,Guatemala,Latin America & Caribbean,shape,colour,Visual–visual,59,0.1488842186118932
+GT,Guatemala,Latin America & Caribbean,shape,curvature,Visual–visual,60,0.4402024441208616
+GT,Guatemala,Latin America & Caribbean,shape,melody,Cross-sense,60,-0.22193915903357747
+HR,Croatia,Europe & Central Asia,chord,melody,Auditory–auditory,60,-0.12696237213555653
+HR,Croatia,Europe & Central Asia,colour,chord,Cross-sense,59,0.225964705272045
+HR,Croatia,Europe & Central Asia,colour,melody,Cross-sense,59,-0.06880416762507455
+HR,Croatia,Europe & Central Asia,curvature,chord,Cross-sense,60,0.10865775852950935
+HR,Croatia,Europe & Central Asia,curvature,colour,Visual–visual,59,-0.060004712303626875
+HR,Croatia,Europe & Central Asia,curvature,melody,Cross-sense,60,0.19254245354222604
+HR,Croatia,Europe & Central Asia,shape,chord,Cross-sense,60,0.2589604136884845
+HR,Croatia,Europe & Central Asia,shape,colour,Visual–visual,59,0.0075522660441395455
+HR,Croatia,Europe & Central Asia,shape,curvature,Visual–visual,60,0.012320924970945772
+HR,Croatia,Europe & Central Asia,shape,melody,Cross-sense,60,0.04608600471899454
+HU,Hungary,Europe & Central Asia,chord,melody,Auditory–auditory,60,0.4534033401888046
+HU,Hungary,Europe & Central Asia,colour,chord,Cross-sense,59,0.3342540504147282
+HU,Hungary,Europe & Central Asia,colour,melody,Cross-sense,59,0.29892048330257803
+HU,Hungary,Europe & Central Asia,curvature,chord,Cross-sense,60,0.28522222679934645
+HU,Hungary,Europe & Central Asia,curvature,colour,Visual–visual,59,0.15125344989187336
+HU,Hungary,Europe & Central Asia,curvature,melody,Cross-sense,60,0.0665947250282835
+HU,Hungary,Europe & Central Asia,shape,chord,Cross-sense,60,0.2896259360330861
+HU,Hungary,Europe & Central Asia,shape,colour,Visual–visual,59,0.19960715203075471
+HU,Hungary,Europe & Central Asia,shape,curvature,Visual–visual,60,0.06553023965930613
+HU,Hungary,Europe & Central Asia,shape,melody,Cross-sense,60,0.4716711102251207
+ID,Indonesia,East Asia & Pacific,chord,melody,Auditory–auditory,60,0.5451883893901098
+ID,Indonesia,East Asia & Pacific,colour,chord,Cross-sense,59,0.01365324994305665
+ID,Indonesia,East Asia & Pacific,colour,melody,Cross-sense,59,0.0414296046301497
+ID,Indonesia,East Asia & Pacific,curvature,chord,Cross-sense,60,-0.23610397999188126
+ID,Indonesia,East Asia & Pacific,curvature,colour,Visual–visual,59,0.16712955954557634
+ID,Indonesia,East Asia & Pacific,curvature,melody,Cross-sense,60,-0.052052665563399124
+ID,Indonesia,East Asia & Pacific,shape,chord,Cross-sense,60,-0.0424719164713183
+ID,Indonesia,East Asia & Pacific,shape,colour,Visual–visual,59,0.14585693143341594
+ID,Indonesia,East Asia & Pacific,shape,curvature,Visual–visual,60,0.32841057605570995
+ID,Indonesia,East Asia & Pacific,shape,melody,Cross-sense,60,0.061677372858059465
+IL,Israel,Middle East & North Africa,chord,melody,Auditory–auditory,60,0.36803314976864054
+IL,Israel,Middle East & North Africa,colour,chord,Cross-sense,59,0.18105989623705565
+IL,Israel,Middle East & North Africa,colour,melody,Cross-sense,59,0.031063935310116614
+IL,Israel,Middle East & North Africa,curvature,chord,Cross-sense,60,0.3939259119392424
+IL,Israel,Middle East & North Africa,curvature,colour,Visual–visual,59,0.258235691174959
+IL,Israel,Middle East & North Africa,curvature,melody,Cross-sense,60,0.40042772000976534
+IL,Israel,Middle East & North Africa,shape,chord,Cross-sense,60,0.18925346420855985
+IL,Israel,Middle East & North Africa,shape,colour,Visual–visual,59,0.09944254933585955
+IL,Israel,Middle East & North Africa,shape,curvature,Visual–visual,60,0.25797884483311656
+IL,Israel,Middle East & North Africa,shape,melody,Cross-sense,60,0.16033618488810286
+IN,India,South Asia,chord,melody,Auditory–auditory,60,0.7273109185247806
+IN,India,South Asia,colour,chord,Cross-sense,59,-0.056765211961437724
+IN,India,South Asia,colour,melody,Cross-sense,59,-0.20779728618481627
+IN,India,South Asia,curvature,chord,Cross-sense,60,0.01989064128681357
+IN,India,South Asia,curvature,colour,Visual–visual,59,0.07839138406706007
+IN,India,South Asia,curvature,melody,Cross-sense,60,0.11242848893367048
+IN,India,South Asia,shape,chord,Cross-sense,60,-0.08914598602416422
+IN,India,South Asia,shape,colour,Visual–visual,59,0.021457007048919837
+IN,India,South Asia,shape,curvature,Visual–visual,60,0.24866821684888019
+IN,India,South Asia,shape,melody,Cross-sense,60,-0.05666289708471755
+IT,Italy,Europe & Central Asia,chord,melody,Auditory–auditory,60,0.6664285390204792
+IT,Italy,Europe & Central Asia,colour,chord,Cross-sense,59,-0.020704187146111275
+IT,Italy,Europe & Central Asia,colour,melody,Cross-sense,59,0.018750696226653932
+IT,Italy,Europe & Central Asia,curvature,chord,Cross-sense,60,-0.1474944805067849
+IT,Italy,Europe & Central Asia,curvature,colour,Visual–visual,59,0.006517870438757839
+IT,Italy,Europe & Central Asia,curvature,melody,Cross-sense,60,-0.08760691251687694
+IT,Italy,Europe & Central Asia,shape,chord,Cross-sense,60,-0.1338310343419523
+IT,Italy,Europe & Central Asia,shape,colour,Visual–visual,59,0.018498022444833864
+IT,Italy,Europe & Central Asia,shape,curvature,Visual–visual,60,-0.0546924073041088
+IT,Italy,Europe & Central Asia,shape,melody,Cross-sense,60,-0.029213464809365586
+JP,Japan,East Asia & Pacific,chord,melody,Auditory–auditory,60,0.5767833577102282
+JP,Japan,East Asia & Pacific,colour,chord,Cross-sense,59,0.1615975098697762
+JP,Japan,East Asia & Pacific,colour,melody,Cross-sense,59,0.15492997372086595
+JP,Japan,East Asia & Pacific,curvature,chord,Cross-sense,60,-0.015040631506425341
+JP,Japan,East Asia & Pacific,curvature,colour,Visual–visual,59,0.03304765001803342
+JP,Japan,East Asia & Pacific,curvature,melody,Cross-sense,60,0.05891236524559489
+JP,Japan,East Asia & Pacific,shape,chord,Cross-sense,60,-0.01772426696761624
+JP,Japan,East Asia & Pacific,shape,colour,Visual–visual,59,0.018169628642963852
+JP,Japan,East Asia & Pacific,shape,curvature,Visual–visual,60,0.320803723890772
+JP,Japan,East Asia & Pacific,shape,melody,Cross-sense,60,0.17946283964277224
+KE,Kenya,Sub-Saharan Africa,chord,melody,Auditory–auditory,60,0.7341452361801968
+KE,Kenya,Sub-Saharan Africa,colour,chord,Cross-sense,59,-0.1729368456078549
+KE,Kenya,Sub-Saharan Africa,colour,melody,Cross-sense,59,-0.33287390312475973
+KE,Kenya,Sub-Saharan Africa,curvature,chord,Cross-sense,60,0.19919533679508336
+KE,Kenya,Sub-Saharan Africa,curvature,colour,Visual–visual,59,-0.023336979971884993
+KE,Kenya,Sub-Saharan Africa,curvature,melody,Cross-sense,60,0.19441907683752094
+KE,Kenya,Sub-Saharan Africa,shape,chord,Cross-sense,60,-0.07791223549599212
+KE,Kenya,Sub-Saharan Africa,shape,colour,Visual–visual,59,0.1535375218074475
+KE,Kenya,Sub-Saharan Africa,shape,curvature,Visual–visual,60,-0.07836664534725514
+KE,Kenya,Sub-Saharan Africa,shape,melody,Cross-sense,60,-0.05669184753313156
+KR,S. Korea,East Asia & Pacific,chord,melody,Auditory–auditory,60,0.49795176352295434
+KR,S. Korea,East Asia & Pacific,colour,chord,Cross-sense,59,0.36033125071312744
+KR,S. Korea,East Asia & Pacific,colour,melody,Cross-sense,59,0.15337530461784468
+KR,S. Korea,East Asia & Pacific,curvature,chord,Cross-sense,60,-0.049443821923402465
+KR,S. Korea,East Asia & Pacific,curvature,colour,Visual–visual,59,-0.027278977646460142
+KR,S. Korea,East Asia & Pacific,curvature,melody,Cross-sense,60,0.06970989620881791
+KR,S. Korea,East Asia & Pacific,shape,chord,Cross-sense,60,0.22271045716872412
+KR,S. Korea,East Asia & Pacific,shape,colour,Visual–visual,59,0.018832648461813265
+KR,S. Korea,East Asia & Pacific,shape,curvature,Visual–visual,60,0.10298728097415354
+KR,S. Korea,East Asia & Pacific,shape,melody,Cross-sense,60,0.41335747331955175
+LT,Lithuania,Europe & Central Asia,chord,melody,Auditory–auditory,60,0.5692810201944115
+LT,Lithuania,Europe & Central Asia,colour,chord,Cross-sense,59,0.2921577138389416
+LT,Lithuania,Europe & Central Asia,colour,melody,Cross-sense,59,0.08835341905035692
+LT,Lithuania,Europe & Central Asia,curvature,chord,Cross-sense,60,0.16716921543259716
+LT,Lithuania,Europe & Central Asia,curvature,colour,Visual–visual,59,0.13285752210290866
+LT,Lithuania,Europe & Central Asia,curvature,melody,Cross-sense,60,0.3279773733197036
+LT,Lithuania,Europe & Central Asia,shape,chord,Cross-sense,60,0.23376594596736738
+LT,Lithuania,Europe & Central Asia,shape,colour,Visual–visual,59,0.10844648648226395
+LT,Lithuania,Europe & Central Asia,shape,curvature,Visual–visual,60,0.038074911638729995
+LT,Lithuania,Europe & Central Asia,shape,melody,Cross-sense,60,0.236502117040163
+LV,Latvia,Europe & Central Asia,chord,melody,Auditory–auditory,60,0.1702541904901245
+LV,Latvia,Europe & Central Asia,colour,chord,Cross-sense,59,0.16409880493351237
+LV,Latvia,Europe & Central Asia,colour,melody,Cross-sense,59,0.11562313668191271
+LV,Latvia,Europe & Central Asia,curvature,chord,Cross-sense,60,0.34780951590863385
+LV,Latvia,Europe & Central Asia,curvature,colour,Visual–visual,59,0.06143319237587134
+LV,Latvia,Europe & Central Asia,curvature,melody,Cross-sense,60,0.04619103564285157
+LV,Latvia,Europe & Central Asia,shape,chord,Cross-sense,60,0.2474414081568504
+LV,Latvia,Europe & Central Asia,shape,colour,Visual–visual,59,0.227685935303909
+LV,Latvia,Europe & Central Asia,shape,curvature,Visual–visual,60,0.2606770915406992
+LV,Latvia,Europe & Central Asia,shape,melody,Cross-sense,60,0.2974032510853704
+MA,Morocco,Middle East & North Africa,chord,melody,Auditory–auditory,60,0.3613010217859924
+MA,Morocco,Middle East & North Africa,colour,chord,Cross-sense,59,0.12316926326568677
+MA,Morocco,Middle East & North Africa,colour,melody,Cross-sense,59,-0.1828296430827287
+MA,Morocco,Middle East & North Africa,curvature,chord,Cross-sense,60,0.14851489175448465
+MA,Morocco,Middle East & North Africa,curvature,colour,Visual–visual,59,-0.03514285193535562
+MA,Morocco,Middle East & North Africa,curvature,melody,Cross-sense,60,0.1196154090006786
+MA,Morocco,Middle East & North Africa,shape,chord,Cross-sense,60,0.03360088301359978
+MA,Morocco,Middle East & North Africa,shape,colour,Visual–visual,59,0.02707907683701553
+MA,Morocco,Middle East & North Africa,shape,curvature,Visual–visual,60,0.44999283423866776
+MA,Morocco,Middle East & North Africa,shape,melody,Cross-sense,60,-0.19580041525556374
+MX,Mexico,Latin America & Caribbean,chord,melody,Auditory–auditory,60,-0.10244895558353903
+MX,Mexico,Latin America & Caribbean,colour,chord,Cross-sense,59,0.10933337136388045
+MX,Mexico,Latin America & Caribbean,colour,melody,Cross-sense,59,0.07598998169776053
+MX,Mexico,Latin America & Caribbean,curvature,chord,Cross-sense,60,0.29678337628623835
+MX,Mexico,Latin America & Caribbean,curvature,colour,Visual–visual,59,0.1281498664105029
+MX,Mexico,Latin America & Caribbean,curvature,melody,Cross-sense,60,0.007308705293470584
+MX,Mexico,Latin America & Caribbean,shape,chord,Cross-sense,60,0.1031171498084693
+MX,Mexico,Latin America & Caribbean,shape,colour,Visual–visual,59,0.018066576410836598
+MX,Mexico,Latin America & Caribbean,shape,curvature,Visual–visual,60,0.4207191435607091
+MX,Mexico,Latin America & Caribbean,shape,melody,Cross-sense,60,0.04887940391970767
+MY,Malaysia,East Asia & Pacific,chord,melody,Auditory–auditory,60,0.7248339393508809
+MY,Malaysia,East Asia & Pacific,colour,chord,Cross-sense,59,0.0490037844188451
+MY,Malaysia,East Asia & Pacific,colour,melody,Cross-sense,59,0.027940745658558756
+MY,Malaysia,East Asia & Pacific,curvature,chord,Cross-sense,60,-0.2649146861462337
+MY,Malaysia,East Asia & Pacific,curvature,colour,Visual–visual,59,0.19396570390127016
+MY,Malaysia,East Asia & Pacific,curvature,melody,Cross-sense,60,-0.23979270779337292
+MY,Malaysia,East Asia & Pacific,shape,chord,Cross-sense,60,-0.11898551589945176
+MY,Malaysia,East Asia & Pacific,shape,colour,Visual–visual,59,-0.11560503880915812
+MY,Malaysia,East Asia & Pacific,shape,curvature,Visual–visual,60,0.28632489612872586
+MY,Malaysia,East Asia & Pacific,shape,melody,Cross-sense,60,-0.04743509128548227
+NG,Nigeria,Sub-Saharan Africa,chord,melody,Auditory–auditory,60,0.7460784351720116
+NG,Nigeria,Sub-Saharan Africa,colour,chord,Cross-sense,59,-0.0016868604747335432
+NG,Nigeria,Sub-Saharan Africa,colour,melody,Cross-sense,59,-0.06444385101285142
+NG,Nigeria,Sub-Saharan Africa,curvature,chord,Cross-sense,60,0.015772251069165487
+NG,Nigeria,Sub-Saharan Africa,curvature,colour,Visual–visual,59,-0.1143705086995232
+NG,Nigeria,Sub-Saharan Africa,curvature,melody,Cross-sense,60,0.06429028591236302
+NG,Nigeria,Sub-Saharan Africa,shape,chord,Cross-sense,60,0.05503518292402467
+NG,Nigeria,Sub-Saharan Africa,shape,colour,Visual–visual,59,0.011700608480814265
+NG,Nigeria,Sub-Saharan Africa,shape,curvature,Visual–visual,60,0.20632753881033197
+NG,Nigeria,Sub-Saharan Africa,shape,melody,Cross-sense,60,0.047340243031563034
+NL,Netherlands,Europe & Central Asia,chord,melody,Auditory–auditory,60,0.3809001246965935
+NL,Netherlands,Europe & Central Asia,colour,chord,Cross-sense,59,0.11741277001925368
+NL,Netherlands,Europe & Central Asia,colour,melody,Cross-sense,59,-0.004020736572297809
+NL,Netherlands,Europe & Central Asia,curvature,chord,Cross-sense,60,-0.03671004903476031
+NL,Netherlands,Europe & Central Asia,curvature,colour,Visual–visual,59,-0.10481406783983761
+NL,Netherlands,Europe & Central Asia,curvature,melody,Cross-sense,60,0.21173260624095663
+NL,Netherlands,Europe & Central Asia,shape,chord,Cross-sense,60,0.0656627184122928
+NL,Netherlands,Europe & Central Asia,shape,colour,Visual–visual,59,0.22593292917325425
+NL,Netherlands,Europe & Central Asia,shape,curvature,Visual–visual,60,-0.18381522522449784
+NL,Netherlands,Europe & Central Asia,shape,melody,Cross-sense,60,0.12890085279283367
+NO,Norway,Europe & Central Asia,chord,melody,Auditory–auditory,60,0.5729162372648784
+NO,Norway,Europe & Central Asia,colour,chord,Cross-sense,59,0.28131630663533064
+NO,Norway,Europe & Central Asia,colour,melody,Cross-sense,59,6.133629693625118e-4
+NO,Norway,Europe & Central Asia,curvature,chord,Cross-sense,60,0.1733346180200442
+NO,Norway,Europe & Central Asia,curvature,colour,Visual–visual,59,0.11244973283538238
+NO,Norway,Europe & Central Asia,curvature,melody,Cross-sense,60,0.26317789625871474
+NO,Norway,Europe & Central Asia,shape,chord,Cross-sense,60,0.26981697513979525
+NO,Norway,Europe & Central Asia,shape,colour,Visual–visual,59,0.03441278565718235
+NO,Norway,Europe & Central Asia,shape,curvature,Visual–visual,60,0.3439922317992504
+NO,Norway,Europe & Central Asia,shape,melody,Cross-sense,60,0.19111241576858043
+PA,Panama,Latin America & Caribbean,chord,melody,Auditory–auditory,60,0.16844330661271495
+PA,Panama,Latin America & Caribbean,colour,chord,Cross-sense,59,0.18697049597761842
+PA,Panama,Latin America & Caribbean,colour,melody,Cross-sense,59,-0.15581580085362795
+PA,Panama,Latin America & Caribbean,curvature,chord,Cross-sense,60,0.057067328777812114
+PA,Panama,Latin America & Caribbean,curvature,colour,Visual–visual,59,0.006853333057589464
+PA,Panama,Latin America & Caribbean,curvature,melody,Cross-sense,60,0.13316934248692383
+PA,Panama,Latin America & Caribbean,shape,chord,Cross-sense,60,0.06612294714984092
+PA,Panama,Latin America & Caribbean,shape,colour,Visual–visual,59,0.18480701419677611
+PA,Panama,Latin America & Caribbean,shape,curvature,Visual–visual,60,0.45818472546545724
+PA,Panama,Latin America & Caribbean,shape,melody,Cross-sense,60,0.1003167064585991
+PE,Peru,Latin America & Caribbean,chord,melody,Auditory–auditory,60,0.5204772959143037
+PE,Peru,Latin America & Caribbean,colour,chord,Cross-sense,59,0.09707449110260197
+PE,Peru,Latin America & Caribbean,colour,melody,Cross-sense,59,-0.02179026344972135
+PE,Peru,Latin America & Caribbean,curvature,chord,Cross-sense,60,-0.09820124734003645
+PE,Peru,Latin America & Caribbean,curvature,colour,Visual–visual,59,-0.03480698130056402
+PE,Peru,Latin America & Caribbean,curvature,melody,Cross-sense,60,-0.06093734435486579
+PE,Peru,Latin America & Caribbean,shape,chord,Cross-sense,60,0.017998329781345725
+PE,Peru,Latin America & Caribbean,shape,colour,Visual–visual,59,-0.02553046182315509
+PE,Peru,Latin America & Caribbean,shape,curvature,Visual–visual,60,0.4573443634890581
+PE,Peru,Latin America & Caribbean,shape,melody,Cross-sense,60,0.04263616459870855
+PH,Philippines,East Asia & Pacific,chord,melody,Auditory–auditory,60,0.722664390609823
+PH,Philippines,East Asia & Pacific,colour,chord,Cross-sense,59,0.06263024645445521
+PH,Philippines,East Asia & Pacific,colour,melody,Cross-sense,59,0.10981839634304728
+PH,Philippines,East Asia & Pacific,curvature,chord,Cross-sense,60,-0.3233735457891503
+PH,Philippines,East Asia & Pacific,curvature,colour,Visual–visual,59,0.11006349118283643
+PH,Philippines,East Asia & Pacific,curvature,melody,Cross-sense,60,-0.19578193549194312
+PH,Philippines,East Asia & Pacific,shape,chord,Cross-sense,60,-0.07071242127666054
+PH,Philippines,East Asia & Pacific,shape,colour,Visual–visual,59,-7.383474746736305e-5
+PH,Philippines,East Asia & Pacific,shape,curvature,Visual–visual,60,0.3223392184359311
+PH,Philippines,East Asia & Pacific,shape,melody,Cross-sense,60,0.024508531624747358
+PK,Pakistan,South Asia,chord,melody,Auditory–auditory,60,0.4994684332417084
+PK,Pakistan,South Asia,colour,chord,Cross-sense,59,0.03022996439842387
+PK,Pakistan,South Asia,colour,melody,Cross-sense,59,-0.006923482013593242
+PK,Pakistan,South Asia,curvature,chord,Cross-sense,60,0.0395966145435142
+PK,Pakistan,South Asia,curvature,colour,Visual–visual,59,-0.03837498736455462
+PK,Pakistan,South Asia,curvature,melody,Cross-sense,60,0.3757649710360451
+PK,Pakistan,South Asia,shape,chord,Cross-sense,60,0.09552667367454906
+PK,Pakistan,South Asia,shape,colour,Visual–visual,59,0.31201763097566654
+PK,Pakistan,South Asia,shape,curvature,Visual–visual,60,0.30066276621659965
+PK,Pakistan,South Asia,shape,melody,Cross-sense,60,0.12567173236589638
+PL,Poland,Europe & Central Asia,chord,melody,Auditory–auditory,60,0.4451476527451915
+PL,Poland,Europe & Central Asia,colour,chord,Cross-sense,59,0.09895001373222974
+PL,Poland,Europe & Central Asia,colour,melody,Cross-sense,59,-0.17726542840452753
+PL,Poland,Europe & Central Asia,curvature,chord,Cross-sense,60,4.537652113855436e-4
+PL,Poland,Europe & Central Asia,curvature,colour,Visual–visual,59,0.01747526787263745
+PL,Poland,Europe & Central Asia,curvature,melody,Cross-sense,60,-0.031264360008369234
+PL,Poland,Europe & Central Asia,shape,chord,Cross-sense,60,0.003627532701740784
+PL,Poland,Europe & Central Asia,shape,colour,Visual–visual,59,0.1586871646323826
+PL,Poland,Europe & Central Asia,shape,curvature,Visual–visual,60,0.011808878935158593
+PL,Poland,Europe & Central Asia,shape,melody,Cross-sense,60,0.11663002465165587
+PT,Portugal,Europe & Central Asia,chord,melody,Auditory–auditory,60,-0.2999219043873658
+PT,Portugal,Europe & Central Asia,colour,chord,Cross-sense,59,0.02380135331304407
+PT,Portugal,Europe & Central Asia,colour,melody,Cross-sense,59,0.03758998423480552
+PT,Portugal,Europe & Central Asia,curvature,chord,Cross-sense,60,0.307991306841561
+PT,Portugal,Europe & Central Asia,curvature,colour,Visual–visual,59,0.07670485395696802
+PT,Portugal,Europe & Central Asia,curvature,melody,Cross-sense,60,-0.02785622766767032
+PT,Portugal,Europe & Central Asia,shape,chord,Cross-sense,60,0.07860659861293424
+PT,Portugal,Europe & Central Asia,shape,colour,Visual–visual,59,-0.07852974552592813
+PT,Portugal,Europe & Central Asia,shape,curvature,Visual–visual,60,0.36236177301834194
+PT,Portugal,Europe & Central Asia,shape,melody,Cross-sense,60,0.1599914573907833
+RO,Romania,Europe & Central Asia,chord,melody,Auditory–auditory,60,0.634894417039128
+RO,Romania,Europe & Central Asia,colour,chord,Cross-sense,59,-0.023051945205711837
+RO,Romania,Europe & Central Asia,colour,melody,Cross-sense,59,-0.03489712338853206
+RO,Romania,Europe & Central Asia,curvature,chord,Cross-sense,60,-0.20821887920427654
+RO,Romania,Europe & Central Asia,curvature,colour,Visual–visual,59,0.02723068692302992
+RO,Romania,Europe & Central Asia,curvature,melody,Cross-sense,60,-0.13648025061047167
+RO,Romania,Europe & Central Asia,shape,chord,Cross-sense,60,-0.13551238606019952
+RO,Romania,Europe & Central Asia,shape,colour,Visual–visual,59,0.022728054459282446
+RO,Romania,Europe & Central Asia,shape,curvature,Visual–visual,60,0.11674337794377955
+RO,Romania,Europe & Central Asia,shape,melody,Cross-sense,60,0.038842254794958085
+RS,Serbia,Europe & Central Asia,chord,melody,Auditory–auditory,60,0.5342094373937689
+RS,Serbia,Europe & Central Asia,colour,chord,Cross-sense,59,0.14044160527836547
+RS,Serbia,Europe & Central Asia,colour,melody,Cross-sense,59,0.08794352665073142
+RS,Serbia,Europe & Central Asia,curvature,chord,Cross-sense,60,-0.07580031735379994
+RS,Serbia,Europe & Central Asia,curvature,colour,Visual–visual,59,0.06911388729948918
+RS,Serbia,Europe & Central Asia,curvature,melody,Cross-sense,60,0.017449189983110364
+RS,Serbia,Europe & Central Asia,shape,chord,Cross-sense,60,0.056971754297293974
+RS,Serbia,Europe & Central Asia,shape,colour,Visual–visual,59,-0.13049612509550115
+RS,Serbia,Europe & Central Asia,shape,curvature,Visual–visual,60,0.49710994559077776
+RS,Serbia,Europe & Central Asia,shape,melody,Cross-sense,60,0.0163655524264645
+RU,Russia,Europe & Central Asia,chord,melody,Auditory–auditory,60,0.6984111392172729
+RU,Russia,Europe & Central Asia,colour,chord,Cross-sense,59,0.45889527146219394
+RU,Russia,Europe & Central Asia,colour,melody,Cross-sense,59,0.39151061320543573
+RU,Russia,Europe & Central Asia,curvature,chord,Cross-sense,60,0.12764711598380693
+RU,Russia,Europe & Central Asia,curvature,colour,Visual–visual,59,0.13672204743719713
+RU,Russia,Europe & Central Asia,curvature,melody,Cross-sense,60,0.20495806444276263
+RU,Russia,Europe & Central Asia,shape,chord,Cross-sense,60,0.3186937636227243
+RU,Russia,Europe & Central Asia,shape,colour,Visual–visual,59,0.25469503564926443
+RU,Russia,Europe & Central Asia,shape,curvature,Visual–visual,60,0.25314719069104413
+RU,Russia,Europe & Central Asia,shape,melody,Cross-sense,60,0.30903769367363065
+SA,Saudi Arabia,Middle East & North Africa,chord,melody,Auditory–auditory,60,-0.19775876308938317
+SA,Saudi Arabia,Middle East & North Africa,colour,chord,Cross-sense,59,0.2721525353091408
+SA,Saudi Arabia,Middle East & North Africa,colour,melody,Cross-sense,59,-0.1356888175390689
+SA,Saudi Arabia,Middle East & North Africa,curvature,chord,Cross-sense,60,0.026175978932757495
+SA,Saudi Arabia,Middle East & North Africa,curvature,colour,Visual–visual,59,-0.12765797950688873
+SA,Saudi Arabia,Middle East & North Africa,curvature,melody,Cross-sense,60,0.07287279150869665
+SA,Saudi Arabia,Middle East & North Africa,shape,chord,Cross-sense,60,0.04877234046879688
+SA,Saudi Arabia,Middle East & North Africa,shape,colour,Visual–visual,59,0.07922502805261661
+SA,Saudi Arabia,Middle East & North Africa,shape,curvature,Visual–visual,60,0.2700317886838598
+SA,Saudi Arabia,Middle East & North Africa,shape,melody,Cross-sense,60,0.11103433386006388
+SE,Sweden,Europe & Central Asia,chord,melody,Auditory–auditory,60,0.6565263791815834
+SE,Sweden,Europe & Central Asia,colour,chord,Cross-sense,59,0.13935902417290277
+SE,Sweden,Europe & Central Asia,colour,melody,Cross-sense,59,0.018230136834153657
+SE,Sweden,Europe & Central Asia,curvature,chord,Cross-sense,60,0.2924755984010705
+SE,Sweden,Europe & Central Asia,curvature,colour,Visual–visual,59,0.0706490269567031
+SE,Sweden,Europe & Central Asia,curvature,melody,Cross-sense,60,0.16503037542484014
+SE,Sweden,Europe & Central Asia,shape,chord,Cross-sense,60,0.2457753518451114
+SE,Sweden,Europe & Central Asia,shape,colour,Visual–visual,59,-0.09185685975465697
+SE,Sweden,Europe & Central Asia,shape,curvature,Visual–visual,60,0.00465680402095682
+SE,Sweden,Europe & Central Asia,shape,melody,Cross-sense,60,0.3865812374202544
+SG,Singapore,East Asia & Pacific,chord,melody,Auditory–auditory,60,0.6275883328443976
+SG,Singapore,East Asia & Pacific,colour,chord,Cross-sense,59,0.12516258828080956
+SG,Singapore,East Asia & Pacific,colour,melody,Cross-sense,59,-0.051852643625482114
+SG,Singapore,East Asia & Pacific,curvature,chord,Cross-sense,60,-0.1551599274262509
+SG,Singapore,East Asia & Pacific,curvature,colour,Visual–visual,59,0.09130554645322972
+SG,Singapore,East Asia & Pacific,curvature,melody,Cross-sense,60,-0.07068219495174538
+SG,Singapore,East Asia & Pacific,shape,chord,Cross-sense,60,-0.0160547416266641
+SG,Singapore,East Asia & Pacific,shape,colour,Visual–visual,59,-0.16493593130014725
+SG,Singapore,East Asia & Pacific,shape,curvature,Visual–visual,60,0.39853467451734914
+SG,Singapore,East Asia & Pacific,shape,melody,Cross-sense,60,0.13051611410404962
+SI,Slovenia,Europe & Central Asia,chord,melody,Auditory–auditory,60,0.4803540695284777
+SI,Slovenia,Europe & Central Asia,colour,chord,Cross-sense,59,0.2771825751341606
+SI,Slovenia,Europe & Central Asia,colour,melody,Cross-sense,59,0.17450550679603005
+SI,Slovenia,Europe & Central Asia,curvature,chord,Cross-sense,60,0.10930987280903326
+SI,Slovenia,Europe & Central Asia,curvature,colour,Visual–visual,59,0.1364322184572484
+SI,Slovenia,Europe & Central Asia,curvature,melody,Cross-sense,60,0.03750681649982919
+SI,Slovenia,Europe & Central Asia,shape,chord,Cross-sense,60,0.17703059411205554
+SI,Slovenia,Europe & Central Asia,shape,colour,Visual–visual,59,0.0019126770917084171
+SI,Slovenia,Europe & Central Asia,shape,curvature,Visual–visual,60,0.39252339742892595
+SI,Slovenia,Europe & Central Asia,shape,melody,Cross-sense,60,0.08509906343519395
+SK,Slovakia,Europe & Central Asia,chord,melody,Auditory–auditory,60,0.35334974078995646
+SK,Slovakia,Europe & Central Asia,colour,chord,Cross-sense,59,0.28351868111853606
+SK,Slovakia,Europe & Central Asia,colour,melody,Cross-sense,59,0.01476484702849044
+SK,Slovakia,Europe & Central Asia,curvature,chord,Cross-sense,60,0.2135438657186878
+SK,Slovakia,Europe & Central Asia,curvature,colour,Visual–visual,59,-0.003546775160257078
+SK,Slovakia,Europe & Central Asia,curvature,melody,Cross-sense,60,0.015072403287534446
+SK,Slovakia,Europe & Central Asia,shape,chord,Cross-sense,60,0.25383918529370075
+SK,Slovakia,Europe & Central Asia,shape,colour,Visual–visual,59,0.1272985042633642
+SK,Slovakia,Europe & Central Asia,shape,curvature,Visual–visual,60,0.017194449647378946
+SK,Slovakia,Europe & Central Asia,shape,melody,Cross-sense,60,0.39540366411441086
+TH,Thailand,East Asia & Pacific,chord,melody,Auditory–auditory,60,0.5550193227441333
+TH,Thailand,East Asia & Pacific,colour,chord,Cross-sense,59,0.10396005264192491
+TH,Thailand,East Asia & Pacific,colour,melody,Cross-sense,59,0.039073585339352686
+TH,Thailand,East Asia & Pacific,curvature,chord,Cross-sense,60,-0.18827563979887801
+TH,Thailand,East Asia & Pacific,curvature,colour,Visual–visual,59,0.11378182331173345
+TH,Thailand,East Asia & Pacific,curvature,melody,Cross-sense,60,0.04199077504585405
+TH,Thailand,East Asia & Pacific,shape,chord,Cross-sense,60,-0.06347942990933389
+TH,Thailand,East Asia & Pacific,shape,colour,Visual–visual,59,0.05088416053016703
+TH,Thailand,East Asia & Pacific,shape,curvature,Visual–visual,60,0.321770512676437
+TH,Thailand,East Asia & Pacific,shape,melody,Cross-sense,60,0.11320125733235309
+TR,Turkey,Europe & Central Asia,chord,melody,Auditory–auditory,60,0.2547275605710488
+TR,Turkey,Europe & Central Asia,colour,chord,Cross-sense,59,0.19058539991155574
+TR,Turkey,Europe & Central Asia,colour,melody,Cross-sense,59,-0.10637347576550074
+TR,Turkey,Europe & Central Asia,curvature,chord,Cross-sense,60,0.4011627336699352
+TR,Turkey,Europe & Central Asia,curvature,colour,Visual–visual,59,0.221545720817157
+TR,Turkey,Europe & Central Asia,curvature,melody,Cross-sense,60,0.005547498694537959
+TR,Turkey,Europe & Central Asia,shape,chord,Cross-sense,60,0.11091345080509607
+TR,Turkey,Europe & Central Asia,shape,colour,Visual–visual,59,0.11011561498191258
+TR,Turkey,Europe & Central Asia,shape,curvature,Visual–visual,60,0.28974370459181703
+TR,Turkey,Europe & Central Asia,shape,melody,Cross-sense,60,-0.10061216320861611
+UA,Ukraine,Europe & Central Asia,chord,melody,Auditory–auditory,60,-0.07014974049578689
+UA,Ukraine,Europe & Central Asia,colour,chord,Cross-sense,59,0.3109633014659097
+UA,Ukraine,Europe & Central Asia,colour,melody,Cross-sense,59,-0.08769311527372439
+UA,Ukraine,Europe & Central Asia,curvature,chord,Cross-sense,60,0.1862744810414246
+UA,Ukraine,Europe & Central Asia,curvature,colour,Visual–visual,59,0.0908008255764099
+UA,Ukraine,Europe & Central Asia,curvature,melody,Cross-sense,60,0.1854722034968133
+UA,Ukraine,Europe & Central Asia,shape,chord,Cross-sense,60,0.2665238486196425
+UA,Ukraine,Europe & Central Asia,shape,colour,Visual–visual,59,0.32059011781768465
+UA,Ukraine,Europe & Central Asia,shape,curvature,Visual–visual,60,0.1937604066888317
+UA,Ukraine,Europe & Central Asia,shape,melody,Cross-sense,60,0.17457287461845117
+US,US,North America,chord,melody,Auditory–auditory,60,0.27495274813604204
+US,US,North America,colour,chord,Cross-sense,59,0.19646684644788354
+US,US,North America,colour,melody,Cross-sense,59,-0.19923116944828898
+US,US,North America,curvature,chord,Cross-sense,60,-0.052174725639374725
+US,US,North America,curvature,colour,Visual–visual,59,0.012025312023880711
+US,US,North America,curvature,melody,Cross-sense,60,-0.0010401858604365203
+US,US,North America,shape,chord,Cross-sense,60,0.04439564194065435
+US,US,North America,shape,colour,Visual–visual,59,-0.008414552021536703
+US,US,North America,shape,curvature,Visual–visual,60,0.4148422153141429
+US,US,North America,shape,melody,Cross-sense,60,-0.02121834364182267
+UY,Uruguay,Latin America & Caribbean,chord,melody,Auditory–auditory,60,0.5195526828745983
+UY,Uruguay,Latin America & Caribbean,colour,chord,Cross-sense,59,0.09870477815785503
+UY,Uruguay,Latin America & Caribbean,colour,melody,Cross-sense,59,-0.0046037214297985464
+UY,Uruguay,Latin America & Caribbean,curvature,chord,Cross-sense,60,-0.07490109266821296
+UY,Uruguay,Latin America & Caribbean,curvature,colour,Visual–visual,59,0.13671478010970256
+UY,Uruguay,Latin America & Caribbean,curvature,melody,Cross-sense,60,-0.1692022394703919
+UY,Uruguay,Latin America & Caribbean,shape,chord,Cross-sense,60,-0.008055271026054562
+UY,Uruguay,Latin America & Caribbean,shape,colour,Visual–visual,59,0.17437587011472985
+UY,Uruguay,Latin America & Caribbean,shape,curvature,Visual–visual,60,0.3577583475869808
+UY,Uruguay,Latin America & Caribbean,shape,melody,Cross-sense,60,0.042013838525556034
+VN,Vietnam,East Asia & Pacific,chord,melody,Auditory–auditory,60,0.6924343860014512
+VN,Vietnam,East Asia & Pacific,colour,chord,Cross-sense,59,-0.1849547754192142
+VN,Vietnam,East Asia & Pacific,colour,melody,Cross-sense,59,-0.2521390437735851
+VN,Vietnam,East Asia & Pacific,curvature,chord,Cross-sense,60,0.026733523491691016
+VN,Vietnam,East Asia & Pacific,curvature,colour,Visual–visual,59,0.08104183208073486
+VN,Vietnam,East Asia & Pacific,curvature,melody,Cross-sense,60,0.06827994039002151
+VN,Vietnam,East Asia & Pacific,shape,chord,Cross-sense,60,-0.15269992468219462
+VN,Vietnam,East Asia & Pacific,shape,colour,Visual–visual,59,0.07702648527109397
+VN,Vietnam,East Asia & Pacific,shape,curvature,Visual–visual,60,0.0017724405790284427
+VN,Vietnam,East Asia & Pacific,shape,melody,Cross-sense,60,0.0011761313405184142
+ZA,S. Africa,Sub-Saharan Africa,chord,melody,Auditory–auditory,60,0.56428927513045
+ZA,S. Africa,Sub-Saharan Africa,colour,chord,Cross-sense,59,0.09835918811335513
+ZA,S. Africa,Sub-Saharan Africa,colour,melody,Cross-sense,59,-0.07231499886305748
+ZA,S. Africa,Sub-Saharan Africa,curvature,chord,Cross-sense,60,-0.14001323589992357
+ZA,S. Africa,Sub-Saharan Africa,curvature,colour,Visual–visual,59,-0.01924032159006946
+ZA,S. Africa,Sub-Saharan Africa,curvature,melody,Cross-sense,60,-0.024759737901691038
+ZA,S. Africa,Sub-Saharan Africa,shape,chord,Cross-sense,60,0.034328878894674654
+ZA,S. Africa,Sub-Saharan Africa,shape,colour,Visual–visual,59,-0.1696611756204944
+ZA,S. Africa,Sub-Saharan Africa,shape,curvature,Visual–visual,60,0.4557313168243403
+ZA,S. Africa,Sub-Saharan Africa,shape,melody,Cross-sense,60,0.011296263684339423

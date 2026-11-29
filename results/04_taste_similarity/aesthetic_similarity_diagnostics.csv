@@ -1,0 +1,9 @@
+variable,method,n_countries,n_pairs,min_effective_rows,max_effective_rows,min_modalities,max_modalities,mds_stress
+global_aesthetics,Pearson correlation (pairwise complete),62,1891,360000,450000,4,5,13.80149628036715
+visual,Pearson correlation (pairwise complete),62,1891,180000,270000,2,3,0.38584985280162715
+auditory,Pearson correlation (pairwise complete),62,1891,180000,180000,2,2,14.995886740957953
+shape,Pearson correlation (pairwise complete),62,1891,90000,90000,1,1,12.99051701621183
+curvature,Pearson correlation (pairwise complete),62,1891,90000,90000,1,1,0.2438781137980523
+colour,Pearson correlation (pairwise complete),61,1830,90000,90000,1,1,7.634650928797059
+chord,Pearson correlation (pairwise complete),62,1891,90000,90000,1,1,11.797772209433571
+melody,Pearson correlation (pairwise complete),62,1891,90000,90000,1,1,18.64152650056321

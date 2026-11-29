@@ -1,0 +1,2 @@
+hypothesis_id,raw_n_sig,n_online,raw_rate,binom_p,binom_ci_lower,binom_ci_upper,fdr_n_sig,fdr_rate,tsimane_effect,tsimane_p_value,tsimane_p_value_two
+03_landscape_portrait,54,61,0.8852459016393442,1.7026187741379855e-62,0.7952402258131668,1,53,0.8688524590163934,-0.03507580676458624,0.84001599840016,0.32016798320167983

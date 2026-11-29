@@ -1,0 +1,3 @@
+comparison,reference_source,our_source,reference_rating_scale,our_rating_scale,n_intervals,pearson_r,p,correlation_interpretation
+Online,Reference online,Our US + Canada,1–4,1–7,15,0.8068542349880924,2.7772597267331325e-4,descriptive correlation of aligned interval means
+Tsimane,Reference Tsimane,Our Tsimane,1–4,1–4,9,0.5022336241029972,0.16826228189968945,descriptive correlation of aligned interval means

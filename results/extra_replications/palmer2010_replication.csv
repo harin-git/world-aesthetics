@@ -1,0 +1,41 @@
+source,series,hue,estimate,ci_lower,ci_upper,n_participants
+Reference,Saturated,R,10.889525773888792,,,
+Reference,Saturated,O,25.983286520223047,,,
+Reference,Saturated,Y,26.49253731343283,,,
+Reference,Saturated,H,3.4243277317806644,,,
+Reference,Saturated,G,20.633864304099433,,,
+Reference,Saturated,C,36.83853459972862,,,
+Reference,Saturated,B,52.44233378561738,,,
+Reference,Saturated,P,23.714509808534444,,,
+Reference,Light,R,1.6749106440793398,,,
+Reference,Light,O,-6.306002033290582,,,
+Reference,Light,Y,5.969252638967632,,,
+Reference,Light,H,-13.704591264412038,,,
+Reference,Light,G,3.046941617017737,,,
+Reference,Light,C,24.14382691389426,,,
+Reference,Light,B,37.33337308947097,,,
+Reference,Light,P,19.55179616914856,,,
+Reference,Muted,R,4.952568945106258,,,
+Reference,Muted,O,-3.6953202437035912,,,
+Reference,Muted,Y,5.969252638967632,,,
+Reference,Muted,H,-8.645332268919134,,,
+Reference,Muted,G,12.92425621155391,,,
+Reference,Muted,C,17.612131915538825,,,
+Reference,Muted,B,34.88923523065165,,,
+Reference,Muted,P,29.381258525413088,,,
+Reference,Dark,R,38.53459972862957,,,
+Reference,Dark,O,-21.70554497596268,,,
+Reference,Dark,Y,-39.65400271370421,,,
+Reference,Dark,H,-5.806076436143435,,,
+Reference,Dark,G,26.49253731343283,,,
+Reference,Dark,C,19.915410665537635,,,
+Reference,Dark,B,28.358208955223887,,,
+Reference,Dark,P,33.994055753246116,,,
+Our GB data,Fixed chroma/lightness,R,4.170599630001291,3.926539854176112,4.4146594058264705,131
+Our GB data,Fixed chroma/lightness,O,3.8791074484629067,3.626869251075944,4.131345645849869,131
+Our GB data,Fixed chroma/lightness,Y,3.5368283247212298,3.254596516414683,3.8190601330277767,131
+Our GB data,Fixed chroma/lightness,H,3.9360983575622104,3.6762160222213867,4.195980692903034,131
+Our GB data,Fixed chroma/lightness,G,4.20828655702926,3.987074890713536,4.429498223344985,131
+Our GB data,Fixed chroma/lightness,C,4.362919999847481,4.139841426962744,4.585998572732218,131
+Our GB data,Fixed chroma/lightness,B,4.331333859101035,4.113469393668447,4.549198324533622,131
+Our GB data,Fixed chroma/lightness,P,4.219754449138149,3.9991765728377686,4.440332325438529,131

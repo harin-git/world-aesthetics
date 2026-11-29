@@ -1,0 +1,6 @@
+variable,method,n_countries,n_pairs,n_missing_pairs,pct_missing_pairs,symmetric,min_similarity,max_similarity,n_effective_rows,mds_stress,n_reference_countries,excluded_countries
+edu,Absolute difference in standardised edu,60,1770,0,0,TRUE,0,0.9998693238764635,,2.3955487339056517e-12,62,BO;Tsimane
+geo,PSW2024 average bilateral geographic distance,61,1830,0,0,TRUE,0,0.9905973987654384,,9.43254590214068,62,Tsimane
+glo,Absolute difference in standardised glo,60,1770,0,0,TRUE,0,1,,7.258012113385456e-8,62,RO;Tsimane
+lang,PSW2024 weighted linguistic-tree distance,61,1830,0,0,TRUE,0,0.8878523476670458,,18.900752598347697,62,Tsimane
+rel,PSW2024 latest-year weighted religious distance,61,1830,0,0,TRUE,0,0.9272538808026739,,8.903137530948271,62,Tsimane

@@ -1,0 +1,42 @@
+key,en,translation
+colour_combination,colour_combination,kombinacja kolorów
+shape,shape,kształt
+chord,chord,akord
+melody,melody,melodia
+curvature,curvature,krzywizna
+custom_yes,Yes,Tak
+custom_no,No,Nie
+main_question,How much do you like this {EXPERIMENT_TYPE_TEXT} from a scale of <strong>1 (not at all) to {POINT_SCALE} (very much)?</strong>,"Jak bardzo podoba Ci się ten {EXPERIMENT_TYPE_TEXT} w skali od <strong>1 (wcale) do {POINT_SCALE} (bardzo)</strong>?"
+colour_info1,This experiment requires seeing different colours on the monitor.,"Ten eksperyment wymaga rozróżniania różnych kolorów na monitorze."
+colour_info2,First we will test if you can see the displayed colours and numbers correctly.,"Najpierw sprawdzimy, czy prawidłowo widzisz wyświetlane kolory i liczby."
+colour_blind_question,Have you been diagnosed with colour blindness?,"Czy zdiagnozowano u Ciebie daltonizm?"
+night_light_warning1,<strong>Warning:</strong> Please turn off any night light / blue light filter mode on your device.,"<strong>Ostrzeżenie:</strong> Wyłącz tryb nocny / filtr niebieskiego światła na swoim urządzeniu."
+night_light_warning2,These modes affect colour display and will impact the experiment.,"Te tryby wpływają na wyświetlanie kolorów i mogą zakłócić eksperyment."
+brightness_check_info1,This experiment requires accurate colour display.,"Ten eksperyment wymaga dokładnego wyświetlania kolorów."
+brightness_check_info2,<strong>Please adjust your screen brightness</strong> until you can clearly see all squares below.,"<strong>Dostosuj jasność ekranu</strong>, aż będziesz wyraźnie widzieć wszystkie poniższe kwadraty."
+brightness_check_info3,How many grey squares can you see?,"Ile szarych kwadratów widzisz?"
+headphone_info1,This experiment requires wearing headphones.,"Ten eksperyment wymaga używania słuchawek."
+headphone_info2,Please wear headphones for the duration of the experiment.,"Proszę nosić słuchawki przez cały czas trwania eksperymentu."
+headphone_info3,I'm wearing headphones,"Mam założone słuchawki"
+start_warning_info1,There is no right answer but our experiment tracks your performance.,"Nie ma prawidłowych odpowiedzi, ale nasz eksperyment śledzi Twoje zachowanie."
+start_warning_info2,We check your consistency. Experiment will terminate early if we detect dishonest behavior.,"Sprawdzamy Twoją spójność. Eksperyment zostanie wcześniej zakończony, jeśli wykryjemy nieuczciwe zachowanie."
+start_warning_info3,Best way to complete the experiment is to provide sincere answers.,"Najlepszym sposobem na ukończenie eksperymentu jest udzielanie szczerych odpowiedzi."
+start_warning_info4,I got it!,"Rozumiem!"
+for_science_info1,Would you say you answered questions in this study sincerely without randomly clicking?,"Czy możesz powiedzieć, że odpowiadałeś na pytania w tym badaniu szczerze, bez losowego klikania?"
+for_science_info2,Your answer will not affect your payment nor your future participations (it's for the sake of science!),"Twoja odpowiedź nie wpłynie na Twoją zapłatę ani przyszłe uczestnictwo (to dla dobra nauki!)"
+listen_sounds,listen to sounds,"posłuchaj dźwięków"
+must_use_headphones,Must use Headphones,"Wymagane słuchawki"
+see_images,see images,"zobacz obrazy"
+study_title,"{STIMULI_TYPE} and tell us how much you like them ({HEADPHONE}Chrome browser only, {ESTIMATE_TIME} minutes, £{PAYMENT})","{STIMULI_TYPE} - oceń ({HEADPHONE}Chrome, {ESTIMATE_TIME} min, £{PAYMENT})"
+study_description1,You will {STIMULI_TYPE} and judge how much you like them ({HEADPHONE}Chrome browser required).,"Będziesz {STIMULI_TYPE} i oceniać, jak bardzo Ci się podobają ({HEADPHONE}wymagana przeglądarka Chrome)."
+study_description2,We recommend opening the experiment in an incognito window in Chrome because some browser add-ons can break the experiment.,"Zalecamy otwarcie eksperymentu w oknie incognito Chrome, ponieważ niektóre dodatki do przeglądarki mogą zakłócić eksperyment."
+study_description3,"If you have any questions or concerns, please contact us through Prolific.","Jeśli masz jakieś pytania lub wątpliwości, skontaktuj się z nami przez Prolific."
+exp_start_info1,"Get ready, you will now start the experiment!","Przygotuj się, zaraz rozpoczniesz eksperyment!"
+exp_start_info2,You will {STIMULI_TYPE} and be asked to rate <b>how much you like them</b>.,"Będziesz {STIMULI_TYPE} i zostaniesz poproszony o ocenę <b>jak bardzo Ci się podobają</b>."
+exp_start_info3,Let's go!,"Zaczynajmy!"
+exp_end_info1,Congrats! You have completed the experiment.,"Gratulacje! Ukończyłeś eksperyment."
+exp_end_info2,"Before you go, we would like to ask you some questions about your basic demographics.","Zanim zakończysz, chcielibyśmy zadać Ci kilka pytań dotyczących podstawowych danych demograficznych."
+antiphase_question,"Which sound is the quietest? 1, 2, or 3?","Który dźwięk jest najcichszy? 1, 2 czy 3?"
+volume_calibration1,Please listen to the following sound and adjust your computer's output volume until it is at a comfortable level.,"Posłuchaj następującego dźwięku i dostosuj głośność komputera do komfortowego poziomu."
+volume_calibration2,"If you can't hear anything, there may be a problem with your playback configuration or your internet connection. You can refresh the page to try loading the audio again.","Jeśli nic nie słyszysz, może być problem z konfiguracją odtwarzania lub połączeniem internetowym. Możesz odświeżyć stronę, aby spróbować ponownie załadować dźwięk."
+beep_headphone_test,"Which sound is different from the other two: 1, 2, or 3?","Który dźwięk różni się od pozostałych dwóch: 1, 2 czy 3?"

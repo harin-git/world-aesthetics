@@ -1,0 +1,16 @@
+type,level,component,correlation,n_home,n_in_lab,n_grid_points
+shape,marginal_1d,Absolute,0.8985222396135416,43,46,512
+shape,marginal_1d,Relational,0.8058852262108592,43,46,512
+shape,taste_space_2d,,0.8448408467266967,43,46,10000
+curvature,marginal_1d,Absolute,0.9584804321091585,44,47,512
+curvature,marginal_1d,Relational,0.9492362614796346,44,47,512
+curvature,taste_space_2d,,0.9176987462082058,44,47,10000
+colour,marginal_1d,Absolute,0.9353211374279432,44,47,512
+colour,marginal_1d,Relational,0.980873008067687,44,47,512
+colour,taste_space_2d,,0.8446359714834782,44,47,10000
+chord,marginal_1d,Absolute,0.884831734261163,44,47,512
+chord,marginal_1d,Relational,0.951410146468499,44,47,512
+chord,taste_space_2d,,0.8328939691318441,44,47,10000
+melody,marginal_1d,Absolute,0.7924093230170983,44,47,512
+melody,marginal_1d,Relational,0.8744163291159974,44,47,512
+melody,taste_space_2d,,0.7755867748068864,44,47,10000

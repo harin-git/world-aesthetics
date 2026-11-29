@@ -1,0 +1,42 @@
+key,en,translation
+colour_combination,colour_combination,颜色组合
+shape,shape,形状
+chord,chord,和弦
+melody,melody,旋律
+curvature,curvature,曲率
+custom_yes,Yes,是
+custom_no,No,否
+main_question,How much do you like this {EXPERIMENT_TYPE_TEXT} from a scale of <strong>1 (not at all) to {POINT_SCALE} (very much)?</strong>,"在<strong>1（完全不喜欢）到{POINT_SCALE}（非常喜欢）</strong>的范围内，您有多喜欢这个{EXPERIMENT_TYPE_TEXT}？"
+colour_info1,This experiment requires seeing different colours on the monitor.,本实验需要您在显示器上观察不同的颜色。
+colour_info2,First we will test if you can see the displayed colours and numbers correctly.,首先我们将测试您是否能正确看到显示的颜色和数字。
+colour_blind_question,Have you been diagnosed with colour blindness?,您是否被诊断出色盲？
+night_light_warning1,<strong>Warning:</strong> Please turn off any night light / blue light filter mode on your device.,"<strong>警告：</strong>请关闭设备上的任何夜间模式/蓝光过滤模式。"
+night_light_warning2,These modes affect colour display and will impact the experiment.,这些模式会影响颜色显示并影响实验结果。
+brightness_check_info1,This experiment requires accurate colour display.,本实验需要准确的颜色显示。
+brightness_check_info2,<strong>Please adjust your screen brightness</strong> until you can clearly see all squares below.,<strong>请调整屏幕亮度</strong>直到您能清楚地看到下方所有方块。
+brightness_check_info3,How many grey squares can you see?,您能看到多少个灰色方块？
+headphone_info1,This experiment requires wearing headphones.,本实验需要佩戴耳机。
+headphone_info2,Please wear headphones for the duration of the experiment.,请在整个实验过程中佩戴耳机。
+headphone_info3,I'm wearing headphones,我已戴上耳机
+start_warning_info1,There is no right answer but our experiment tracks your performance.,没有标准答案，但我们会追踪您的表现。
+start_warning_info2,We check your consistency. Experiment will terminate early if we detect dishonest behavior.,我们会检查您答案的一致性。如果检测到不诚实行为，实验将提前终止。
+start_warning_info3,Best way to complete the experiment is to provide sincere answers.,完成实验的最佳方式是提供真诚的答案。
+start_warning_info4,I got it!,我明白了！
+for_science_info1,Would you say you answered questions in this study sincerely without randomly clicking?,您是否认为自己在本研究中认真回答了问题而不是随意点击？
+for_science_info2,Your answer will not affect your payment nor your future participations (it's for the sake of science!),您的答案不会影响您的报酬或未来的参与机会（这是为了科学研究！）
+listen_sounds,listen to sounds,聆听声音
+must_use_headphones,Must use Headphones,必须使用耳机
+see_images,see images,观看图像
+study_title,"{STIMULI_TYPE} and tell us how much you like them ({HEADPHONE}Chrome browser only, {ESTIMATE_TIME} minutes, £{PAYMENT})","{STIMULI_TYPE}评分（{HEADPHONE}仅限Chrome，{ESTIMATE_TIME}分钟，£{PAYMENT}）"
+study_description1,You will {STIMULI_TYPE} and judge how much you like them ({HEADPHONE}Chrome browser required).,"您将{STIMULI_TYPE}并判断您有多喜欢它们（{HEADPHONE}需要Chrome浏览器）。"
+study_description2,We recommend opening the experiment in an incognito window in Chrome because some browser add-ons can break the experiment.,我们建议在Chrome的隐身窗口中打开实验，因为某些浏览器插件可能会影响实验。
+study_description3,"If you have any questions or concerns, please contact us through Prolific.",如果您有任何问题或疑虑，请通过Prolific联系我们。
+exp_start_info1,"Get ready, you will now start the experiment!",准备好了，现在开始实验！
+exp_start_info2,You will {STIMULI_TYPE} and be asked to rate <b>how much you like them</b>.,"您将{STIMULI_TYPE}，并被要求评价<b>您有多喜欢它们</b>。"
+exp_start_info3,Let's go!,让我们开始吧！
+exp_end_info1,Congrats! You have completed the experiment.,恭喜！您已完成实验。
+exp_end_info2,"Before you go, we would like to ask you some questions about your basic demographics.",在您离开之前，我们想问您一些关于基本人口统计信息的问题。
+antiphase_question,"Which sound is the quietest? 1, 2, or 3?","哪个声音最安静？1、2还是3？"
+volume_calibration1,Please listen to the following sound and adjust your computer's output volume until it is at a comfortable level.,请听以下声音并调整计算机的输出音量，直到达到舒适的水平。
+volume_calibration2,"If you can't hear anything, there may be a problem with your playback configuration or your internet connection. You can refresh the page to try loading the audio again.","如果您听不到任何声音，可能是播放配置或互联网连接出现问题。您可以刷新页面重新加载音频。"
+beep_headphone_test,"Which sound is different from the other two: 1, 2, or 3?","哪个声音与其他两个不同：1、2还是3？"

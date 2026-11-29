@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "World Aesthetic Survey: analysis code and experiment files"
+authors:
+  - family-names: Lee
+    given-names: Harin
+    orcid: "https://orcid.org/0000-0001-5579-4547"
+  - family-names: Van Geert
+    given-names: Eline
+    orcid: "https://orcid.org/0000-0002-7848-5998"
+  - family-names: Çelen
+    given-names: Elif
+    orcid: "https://orcid.org/0009-0009-5200-0348"
+  - family-names: Hołubowska
+    given-names: Zofia
+    orcid: "https://orcid.org/0009-0002-1113-4509"
+  - family-names: Anglada-Tort
+    given-names: Manuel
+    orcid: "https://orcid.org/0000-0003-3421-9361"
+  - family-names: Marjieh
+    given-names: Raja
+    orcid: "https://orcid.org/0000-0001-8156-1333"
+  - family-names: Park
+    given-names: Minsu
+    orcid: "https://orcid.org/0000-0002-9610-2938"
+  - family-names: Jacoby
+    given-names: Nori
+    orcid: "https://orcid.org/0000-0003-2868-0100"
+license: MIT
+repository-code: "https://github.com/harin-git/world-aesthetics"
+url: "http://worldaestheticsurvey.org"

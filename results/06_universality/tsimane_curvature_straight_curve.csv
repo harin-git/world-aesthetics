@@ -1,0 +1,2 @@
+straight_mean_z,straight_mean_z_lower,straight_mean_z_upper,curve_mean_z,curve_mean_z_lower,curve_mean_z_upper,cohen_d_straight_minus_curve,cohen_d_lower,cohen_d_upper,p_value,n_participants
+0.6998824874082077,0.5180740172762833,0.8759627883545765,-0.035576025834401524,-0.04784671293503285,-0.023616449334258743,0.8938601507482248,0.6351879666390892,1.2304605299861109,8.965647502110782e-11,70

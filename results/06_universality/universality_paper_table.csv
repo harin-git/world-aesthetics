@@ -1,0 +1,16 @@
+no,candidate,reference,online,small_scale
+1,Square (1:1),"McManus, 1980",92%,FALSE
+2,Golden ratio (1.618),"Fechner, 1876",3%,FALSE
+3,Landscape > portrait,"Green, 1995; McManus, 1980",89%,FALSE
+4,Large > small,"Silvera et al., 2002",100%,TRUE
+5,Curve > straight,"Bertamini et al., 2016",93%,FALSE
+6,S curve,"Hogarth, 1753",100%,FALSE
+7,C curve,"Hogarth, 1753",57%,FALSE
+8,Smaller > larger contrast,"Schloss & Palmer, 2011",53%,FALSE
+9,Like blue colour,"Palmer & Schloss, 2010",100%,FALSE
+10,Dislike mud colour,"Palmer & Schloss, 2010",100%,FALSE
+11,Consonance > dissonance,"McDermott et al., 2016",98%,TRUE
+12,12-tone equal temperament,"Marjieh et al., 2024",92%,TRUE
+13,Small > large intervals,"Savage et al., 2015",23%,FALSE
+14,High > low,"Collier & Hubbard, 2001",74%,TRUE
+15,Ascending > descending,"Vos & Troost, 1989",64%,

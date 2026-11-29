@@ -1,0 +1,42 @@
+key,en,translation
+colour_combination,colour_combination,색상 조합
+shape,shape,모양
+chord,chord,화음
+melody,melody,멜로디
+curvature,curvature,곡률
+custom_yes,Yes,예
+custom_no,No,아니오
+main_question,How much do you like this {EXPERIMENT_TYPE_TEXT} from a scale of <strong>1 (not at all) to {POINT_SCALE} (very much)?</strong>,"<strong>1점(전혀 좋아하지 않음)부터 {POINT_SCALE}점(매우 좋아함)</strong>까지의 척도로, 이 {EXPERIMENT_TYPE_TEXT}를 얼마나 좋아하시나요?"
+colour_info1,This experiment requires seeing different colours on the monitor.,"이 실험은 모니터에서 서로 다른 색상을 볼 수 있어야 합니다."
+colour_info2,First we will test if you can see the displayed colours and numbers correctly.,"먼저 표시되는 색상과 숫자를 정확하게 볼 수 있는지 테스트하겠습니다."
+colour_blind_question,Have you been diagnosed with colour blindness?,"색맹 진단을 받은 적이 있으신가요?"
+night_light_warning1,<strong>Warning:</strong> Please turn off any night light / blue light filter mode on your device.,"<strong>경고:</strong> 기기의 야간 모드/블루라이트 필터를 끄시기 바랍니다."
+night_light_warning2,These modes affect colour display and will impact the experiment.,"이러한 모드는 색상 표시에 영향을 미치며 실험 결과에 영향을 줄 수 있습니다."
+brightness_check_info1,This experiment requires accurate colour display.,"이 실험은 정확한 색상 표시가 필요합니다."
+brightness_check_info2,<strong>Please adjust your screen brightness</strong> until you can clearly see all squares below.,"아래의 모든 사각형이 선명하게 보일 때까지 <strong>화면 밝기를 조정해 주세요</strong>."
+brightness_check_info3,How many grey squares can you see?,"회색 사각형이 몇 개 보이시나요?"
+headphone_info1,This experiment requires wearing headphones.,"이 실험은 헤드폰 착용이 필요합니다."
+headphone_info2,Please wear headphones for the duration of the experiment.,"실험이 진행되는 동안 헤드폰을 착용해 주세요."
+headphone_info3,I'm wearing headphones,"헤드폰을 착용했습니다"
+start_warning_info1,There is no right answer but our experiment tracks your performance.,"정답은 없지만 실험에서 응답 패턴을 추적합니다."
+start_warning_info2,We check your consistency. Experiment will terminate early if we detect dishonest behavior.,"응답의 일관성을 확인합니다. 불성실한 응답이 감지되면 실험이 조기 종료됩니다."
+start_warning_info3,Best way to complete the experiment is to provide sincere answers.,"실험을 완료하는 가장 좋은 방법은 성실하게 응답하는 것입니다."
+start_warning_info4,I got it!,"알겠습니다!"
+for_science_info1,Would you say you answered questions in this study sincerely without randomly clicking?,"이 연구의 질문에 무작위로 클릭하지 않고 성실하게 답변하셨나요?"
+for_science_info2,Your answer will not affect your payment nor your future participations (it's for the sake of science!),"귀하의 답변은 보상이나 향후 참여에 영향을 미치지 않습니다 (이는 순수하게 과학적 목적을 위한 것입니다!)"
+listen_sounds,listen to sounds,"소리 듣기"
+must_use_headphones,Must use Headphones,"헤드폰 필수"
+see_images,see images,"이미지 보기"
+study_title,"{STIMULI_TYPE} and tell us how much you like them ({HEADPHONE}Chrome browser only, {ESTIMATE_TIME} minutes, £{PAYMENT})","{STIMULI_TYPE}를 하고 얼마나 좋아하나요? ({HEADPHONE}Chrome 브라우저만 가능, {ESTIMATE_TIME}분 소요, £{PAYMENT})"
+study_description1,You will {STIMULI_TYPE} and judge how much you like them ({HEADPHONE}Chrome browser required).,"귀하는 {STIMULI_TYPE}를 하고 얼마나 좋아하는지 평가하게 됩니다 ({HEADPHONE}Chrome 브라우저 필요)."
+study_description2,We recommend opening the experiment in an incognito window in Chrome because some browser add-ons can break the experiment.,"일부 브라우저 확장 프로그램이 실험을 방해할 수 있으므로 Chrome의 시크릿 창에서 실험을 여는 것을 권장합니다."
+study_description3,"If you have any questions or concerns, please contact us through Prolific.","질문이나 우려사항이 있으시면 Prolific을 통해 연락해 주세요."
+exp_start_info1,"Get ready, you will now start the experiment!","준비하세요, 이제 실험을 시작합니다!"
+exp_start_info2,You will {STIMULI_TYPE} and be asked to rate <b>how much you like them</b>.,"귀하는 {STIMULI_TYPE}를 하고 <b>얼마나 좋아하는지</b> 평가하게 됩니다."
+exp_start_info3,Let's go!,"시작합시다!"
+exp_end_info1,Congrats! You have completed the experiment.,"축하합니다! 실험을 완료하셨습니다."
+exp_end_info2,"Before you go, we would like to ask you some questions about your basic demographics.","마지막으로, 기본적인 인구통계학적 질문을 몇 가지 드리고자 합니다."
+antiphase_question,"Which sound is the quietest? 1, 2, or 3?","어떤 소리가 가장 조용한가요? 1, 2, 또는 3?"
+volume_calibration1,Please listen to the following sound and adjust your computer's output volume until it is at a comfortable level.,"다음 소리를 듣고 편안한 수준이 될 때까지 컴퓨터의 출력 볼륨을 조정해 주세요."
+volume_calibration2,"If you can't hear anything, there may be a problem with your playback configuration or your internet connection. You can refresh the page to try loading the audio again.","소리가 들리지 않는다면 재생 설정이나 인터넷 연결에 문제가 있을 수 있습니다. 페이지를 새로고침하여 오디오를 다시 로드해 보세요."
+beep_headphone_test,"Which sound is different from the other two: 1, 2, or 3?","세 소리 중 다른 하나는 무엇인가요: 1, 2, 또는 3?"

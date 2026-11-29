@@ -1,0 +1,30 @@
+variable,method,n_countries,n_pairs,n_missing_pairs,pct_missing_pairs,symmetric,min_similarity,max_similarity,n_effective_rows,mds_stress
+chord,Pearson correlation (pairwise complete),62,1891,0,0,TRUE,-0.5762896414186673,0.8908417613989367,90000,11.805401247505213
+chord_spearman,Spearman correlation (pairwise complete),62,1891,0,0,TRUE,-0.6086562599063199,0.8601485297733189,90000,
+colour,Pearson correlation (pairwise complete),61,1830,0,0,TRUE,-0.22872059063849629,0.9678225591967948,90000,7.37652640479822
+colour_spearman,Spearman correlation (pairwise complete),61,1830,0,0,TRUE,-0.16405097670984994,0.9681652002025556,90000,
+curvature,Pearson correlation (pairwise complete),62,1891,0,0,TRUE,-0.851576208033812,0.973030423522178,90000,0.20177304787603323
+curvature_spearman,Spearman correlation (pairwise complete),62,1891,0,0,TRUE,-0.8330487331822696,0.9729904165573076,90000,
+edu,max-normalised dist distance,60,1770,0,0,TRUE,0,0.9998693238764635,,2.395884770677193e-12
+gdp,max-normalised dist distance,61,1830,0,0,TRUE,0,0.9998957190385424,,2.523175099084374e-12
+gene,max-normalised dist distance,43,903,0,0,TRUE,0,0.9968365383827146,,4.810411781317445
+geo,max-normalised dist distance,61,1830,0,0,TRUE,0,0.9905973987654384,,9.432545902140635
+glo,max-normalised dist distance,60,1770,0,0,TRUE,0,1,,7.258012122074587e-8
+global_aesthetics,Pearson correlation (pairwise complete),62,1891,0,0,TRUE,-0.2115615483884175,0.8747693999994649,360000,13.808473307118946
+global_aesthetics_complete_country,Pearson correlation (complete countries),61,1830,0,0,TRUE,-0.2115615483884175,0.8747693999994648,450000,13.548589177283404
+global_aesthetics_spearman,Spearman correlation (pairwise complete),62,1891,0,0,TRUE,-0.14885308730433364,0.881631928757381,360000,
+hdi,max-normalised dist distance,61,1830,0,0,TRUE,0,1,,2.4045443924187018e-8
+imm,max-normalised dist distance,61,1830,0,0,TRUE,0,0.9996642048842064,,2.578700875436372e-12
+lang,max-normalised dist distance,61,1830,0,0,TRUE,0,0.8878523476670458,,18.90075259834786
+melody,Pearson correlation (pairwise complete),62,1891,0,0,TRUE,0.04241232372345151,0.875693067849024,90000,18.71509710973779
+melody_spearman,Spearman correlation (pairwise complete),62,1891,0,0,TRUE,-0.02748203182760684,0.8942165859400598,90000,
+pop,max-normalised dist distance,61,1830,0,0,TRUE,0,0.999989803990594,,2.391795834147296e-12
+rel,max-normalised dist distance,61,1830,0,0,TRUE,0,0.927253880802674,,8.903137530948284
+shape,Pearson correlation (pairwise complete),62,1891,0,0,TRUE,0.37595681282676624,0.9677716294398112,90000,12.965873151322096
+shape_spearman,Spearman correlation (pairwise complete),62,1891,0,0,TRUE,0.420884811805706,0.97286867341591,90000,
+soc,max-normalised log Social Connectedness Index,58,1653,0,0,TRUE,0.2500416747607831,0.7426612512243446,,19.927171287913993
+urb,max-normalised dist distance,61,1830,0,0,TRUE,0,0.9999714085574188,,2.3259485402082998e-12
+web,max-normalised dist distance,61,1830,0,0,TRUE,0,0.999618203348476,,2.121844946787435e-12
+wvs,max-normalised dist distance,59,1711,0,0,TRUE,0,0.3432746457821813,,17.72341453900935
+yt_artist,max-normalised dist distance,44,946,0,0,TRUE,0,0.5925644916540213,,22.281087767756517
+yt_song,max-normalised dist distance,44,946,0,0,TRUE,0,0.5423590998893698,,21.266375020500732
