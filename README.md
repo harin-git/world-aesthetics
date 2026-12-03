@@ -2,7 +2,7 @@
 
 Analysis code and experiment files for
 
-> **Constructing taste spaces reveals variations and structures of aesthetic preferences across 62 societies**
+> **Testing universality of aesthetic taste across 62 societies**
 >
 > Harin Lee, Eline Van Geert, Elif Çelen, Zofia Hołubowska, Manuel Anglada-Tort, Raja Marjieh, Minsu Park and Nori Jacoby
 
