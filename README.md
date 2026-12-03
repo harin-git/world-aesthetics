@@ -8,7 +8,7 @@ Analysis code and experiment files for
 
 This repository contains code for how every result and figure in the paper was computed.
 
-The data are archived separately on Zenodo at [doi:10.5281/zenodo.24665316](https://doi.org/10.5281/zenodo.24665316) as four zip files. `trial_response.zip` holds the anonymised trial responses and participant data (`data/public/`), `taste_space.zip` the computed taste spaces at 300 × 300 and 100 × 100, `preference_curves.zip` the relational and absolute preference curves for each modality, and `figure_table_data.zip` the source data for the main and Extended Data figures and tables. The interactive version of the data and figures is available at https://www.worldaestheticsurvey.org.
+The data are archived separately on Zenodo at [doi:10.5281/zenodo.24665315](https://doi.org/10.5281/zenodo.24665315) as four zip files. `trial_response.zip` holds the anonymised trial responses and participant data (`data/public/`), `taste_space.zip` the computed taste spaces at 300 × 300 and 100 × 100, `preference_curves.zip` the relational and absolute preference curves for each modality, and `figure_table_data.zip` the source data for the main and Extended Data figures and tables. The interactive version of the data and figures is available at https://www.worldaestheticsurvey.org.
 
 ## Contents
 
